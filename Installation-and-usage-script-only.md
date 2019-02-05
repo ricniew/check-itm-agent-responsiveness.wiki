@@ -36,6 +36,10 @@ When StaA = N and agent is reported as not-responsive this could have the follow
 
 1. Agent timed out after data was requested. Here no further actions are required. Your MS-OFFLINE situation will trigger this event and the "Agent Offline Process" takes place.
 
+**Conclusion:**
+
+You may consider agents as not-responsive when **StaA **= "Y" yes and **Responsiveness**="NO response". Eventually some analysis can be performed in case of StaA="N" (in case it was not stopped manually).
+
 
 ## 3. USAGE
 ### SYNTAX
