@@ -18,19 +18,19 @@ Please note that responsive agents are not reported (but you can modify the proc
 
 **Where:**
 
-Managed System  = Managed System Name
+Managed System  = _Managed System Name_
 
-PC              = Product Code
+PC              = _Product Code_
 
-StaB            = Status Before Real Time Date Request (Y= on line; N= offline)
+StaB            = _Status Before Real Time Date Request (Y= on line; N= offline)_
 
-Responisiveness = Responsiveness Status
+Responisiveness = _Responsiveness Status_
 
-StaA            = Status After Real Time Date Request  (Y= on line; N= offline)
+StaA            = _Status After Real Time Date Request  (Y= on line; N= offline)_
 
-TEMS            = TEMS agent is connected with
+TEMS            = _TEMS agent is connected with_
 
-When StaA = N and agent is reported as not-responsive this could have the following reasons:
+When StaA= "N" and Responsiveness= "NO response" this could have the following reasons:
 
 1. In big environments with thousand of agents it is normal that agents are stopped (for example because of a maintenance window). In this specific case it could be that just after the real time data request the agent was stopped manually, hence no data was send back to the TEMS. Thus the tool assumes that agent is not responsive and no further checks are performed (to reduce the run time). Therefore you need to execute this script twice: start, wait 15 min and execute it again. Then compare both outputs and consider only those agent as not-responive which are reported in both runs.
 
