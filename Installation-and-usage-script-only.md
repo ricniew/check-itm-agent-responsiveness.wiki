@@ -1,1 +1,4 @@
-# Installation and usage script only
+# download latest release here:
+
+# usage
+
