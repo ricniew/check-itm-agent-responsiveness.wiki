@@ -1,7 +1,36 @@
-## Download tool
-If you did not done it already download the latest release of this tool: ????????????? 
+## DOWNLOAD TOOL
+1. If you did not done it already download the latest release of this tool: ????????????? 
+1. The zip downloaded contains the following files:
+    * Readme
+    * Agentbuilder archive
+    * xxxxxx
 
-## Usage
+1. Unzip K55.zip
+1. Navigate into the "K55 Agent Responsiveness\scripts\common" directory
 
-## Sample executions
+## USAGE
+### SYNTAX
 
+Syntax:
+
+>   check_resp.pl {-s host} [-p port] {-u username} {-w userpass} {-n temsname} {-t agt type} [-l dir] [-o timeout] [-pr] [-h]\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -s  Protocol and Hostname or IP address of the SOAP HUB\
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   (e.g. HTTP://host, HTTP://10.12.33.123). Only HTTP and HTTPS are supported..\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -p  Port of the SOAP HUB. (default is 1920)\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -u  Soap user\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -w  Soap user pw\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -n  TEMS name you want to chek agents on (RTEMS_01). If not set, selected agent type on all running TEMS is checked\
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      (by default all agents defined by the "-t" paramter are check on all existing TEMS)\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -t  Agent type (e.g "ux lz" (no default set)  -l  Log file home directory (Default is ITMHOME/logs)\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -o  SQL Timeout value (default is 60 = 1min)\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -pr Print results to STDOUT (not set by default)\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -h  Display help\
+
+### SAMPLE executions
+Examples:
+
+     check_resp.pl -s http://hubtems -p 1920 -u sysadmin -t nt ux lz
+     check_resp.pl -s localhost -p 1920 -u sysadmin -t nt ux lz -pr
+     check_resp.pl -s localhost -u sysadmin -w sysadpw -t nt ux lz -pr -n REMOTE_TEMS01
+     check_resp.pl -s localhost -u sysadmin -w sysadpw -t nt ux lz -l D:\IBM\scripts
+     check_resp.pl -s https://10.23.144.213 -p 3661 -u sysadmin -w sysadpw -t ux lz -o 30
