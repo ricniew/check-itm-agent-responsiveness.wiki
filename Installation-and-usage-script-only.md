@@ -39,7 +39,7 @@ When StaA= "N" and Responsiveness= "NO response" this could have the following r
 
 **Conclusion:**
 
-You may consider agents as not-responsive when **StaA **= "Y" yes and **Responsiveness**="NO response". Eventually further selective analysis can be performed in case of StaA="N" (for example when agent was not stopped manually).
+You may consider agents as not-responsive when **StaA**= "Y" yes and **Responsiveness**="NO response". Eventually further selective analysis can be performed in case of StaA="N" (for example when agent was not stopped manually).
 
 
 ## 3. USAGE
