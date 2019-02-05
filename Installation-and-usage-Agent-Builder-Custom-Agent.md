@@ -1,7 +1,7 @@
-1. Download latest release here:
+## Download latest release here
 
-1. Install the Agent Builder Custom Agent
+## Install the Agent Builder Custom Agent
 
-1. Create situations 
+## Create situations 
 
-1. Workspace screeshots
+## Workspace screeshots
