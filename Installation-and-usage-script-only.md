@@ -33,7 +33,7 @@ Please note that responsive agents are not reported (but you can modify the proc
 
 When StaA= "N" and Responsiveness= "NO response" this could have the following reasons:
 
-1. In big environments with thousand of agents it is normal that agents are stopped (for example because of a maintenance window). In this specific case it could be that just after the real time data request the agent was stopped manually, hence no data was send back to the TEMS. Thus the tool assumes that agent is not responsive and no further checks are performed (to reduce the run time). Therefore you need to execute this script twice: _start, wait 15 min and execute it again_. Then compare both outputs and consider only those agent as not-responive which are reported in both runs.
+1. In big environments with thousand of agents it is normal that agents are stopped (for example because of a maintenance window). In this specific case it could be that just after the real time data request the agent was stopped manually, hence no data was send back to the TEMS. Thus the tool assumes that agent is not responsive and no further checks are performed (to reduce the run time). Therefore you need to execute this script twice: _start, wait 15 min and execute it again_. Then compare both outputs and consider only those agent as not-responsive which are reported in both runs.
 
 1. Agent timed out after data was requested. Here no further actions are required. The MS-OFFLINE situation will trigger this event and your defined "Agent Offline Process" takes place.
 
