@@ -1,4 +1,4 @@
-## DOWNLOAD TOOL
+## 1. DOWNLOAD TOOL
 1. If you did not done it already download the latest release of this tool: ????????????? 
 1. The zip downloaded contains the following files:
     * Readme
@@ -8,7 +8,15 @@
 1. Unzip K55.zip
 1. Navigate into the "K55 Agent Responsiveness\scripts\common" directory
 
-## USAGE
+## 2. USAGE
+You need to execute this script once, wait 15 min, execute it again.
+...
+...
+sadfsadf
+
+
+
+## 3. USAGE
 ### SYNTAX
 
 Syntax:
