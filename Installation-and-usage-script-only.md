@@ -20,15 +20,16 @@ Please note that responsive agents are not reported (but you can modify the proc
 
 Managed System  = _Managed System Name_
 
-PC              = _Product Code_
+&nbsp;&nbsp;&nbsp;&nbsp;PC              = _Product Code_
 
-StaB            = _Status Before Real Time Date Request (Y= on line; N= offline)_
+&nbsp;&nbsp;&nbsp;&nbsp;StaB            = _Status Before Real Time Date Request (Y= on line; N= offline)_
 
-Responisiveness = _Responsiveness Status_
+&nbsp;&nbsp;&nbsp;&nbsp;Responisiveness = _Responsiveness Status_
 
-StaA            = _Status After Real Time Date Request  (Y= on line; N= offline)_
+&nbsp;&nbsp;&nbsp;&nbsp;StaA            = _Status After Real Time Date Request  (Y= on line; N= offline)_
 
-TEMS            = _TEMS agent is connected with_
+&nbsp;&nbsp;&nbsp;&nbsp;TEMS            = _TEMS agent is connected with_
+
 
 When StaA= "N" and Responsiveness= "NO response" this could have the following reasons:
 
