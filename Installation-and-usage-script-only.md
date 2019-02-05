@@ -29,15 +29,23 @@ Syntax:
 >&nbsp;&nbsp;&nbsp;&nbsp;  -h  Display help
 
 ### SAMPLE executions
-Examples:
+* Verify all OS agent's health (nt ux lz)
 
-     check_resp.pl -s http://hubtems -p 1920 -u sysadmin -t nt ux lz
-     check_resp.pl -s localhost -p 1920 -u sysadmin -t nt ux lz -pr
-     check_resp.pl -s localhost -u sysadmin -w sysadpw -t nt ux lz -pr -n REMOTE_TEMS01
-     check_resp.pl -s localhost -u sysadmin -w sysadpw -t nt ux lz -l D:\IBM\scripts
-     check_resp.pl -s https://10.23.144.213 -p 3661 -u sysadmin -w sysadpw -t ux lz -o 30
+      check_resp.pl -s http://hubtems -p 1920 -u sysadmin -t nt ux lz
+* Verify all Log file agent's health (lo) and print results to STDOUT
 
-### SAMPLE outputs
+      check_resp.pl -s localhost -p 1920 -u sysadmin -t lo -pr
+* Verify all OS agent's health (nt ux lz) on a specific remote TEMS
+
+      check_resp.pl -s localhost -u sysadmin -w sysadpw -t nt ux lz -pr -n REMOTE_TEMS01
+* Verify all OS agent's health (nt ux lz) and indicate directory were output to save
+
+      check_resp.pl -s localhost -u sysadmin -w sysadpw -t nt ux lz -l D:\IBM\scripts
+* Verify all OS agent's health (nt ux lz) and set HUBs SOAP portnumber to use
+
+      check_resp.pl -s https://10.23.144.213 -p 3661 -u sysadmin -w sysadpw -t ux lz -o 30
+
+### SAMPLE output
 
 ..
 ...
