@@ -8,7 +8,7 @@
 1. Unzip K55.zip
 1. Navigate into the "K55 Agent Responsiveness\scripts\common" directory
 
-## 2. USAGE
+## 2. CONSIDERATIONS
 You need to execute this script once, wait 15 min, execute it again.
 ...
 ...
