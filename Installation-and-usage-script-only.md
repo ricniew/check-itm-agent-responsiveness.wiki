@@ -1,6 +1,6 @@
-1. Download latest release here:
+## Download latest release here:
 
-1. Usage
+## Usage
 
-1. Sample executions
+## Sample executions
 
