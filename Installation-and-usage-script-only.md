@@ -9,7 +9,7 @@
 1. Navigate into the "K55 Agent Responsiveness\scripts\common" directory
 
 ## 2. CONSIDERATIONS
-Please note that responsive agent are not reported. The output of the procedure for the not-responsive agent is the following:
+Please note that responsive agents are not reported (but you can modify the procedure to do so). The output of the procedure for the not-responsive agents is the following:
 
     Managed System                    PC   StaB  Responsiveness   StaB  TEMS 
     --------------                    --   ----  --------------   ----  ----
