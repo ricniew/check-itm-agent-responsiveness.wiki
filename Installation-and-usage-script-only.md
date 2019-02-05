@@ -1,4 +1,4 @@
-# download latest release here:
+1. Download latest release here:
 
-# usage
+1. Usage
 
