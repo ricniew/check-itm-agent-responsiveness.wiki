@@ -46,7 +46,41 @@ Syntax:
       check_resp.pl -s https://10.23.144.213 -p 3661 -u sysadmin -w sysadpw -t ux lz -o 30
 
 ### SAMPLE output
+    sles1164:/opt/IBM/ITM/logs # /tmp/test.pl -s 192.168.65.111 -t lz nt -u sysadmin -w asdfsadf -l /opt/IBM/ITM/logs -pr
+    2019-02-05.172337 INFO: Procedure "/tmp/test.pl" Version V3.3 started. LOG Home is /opt/IBM/ITM/logs/
+    2019-02-05.172337 INFO: Sub_AgentMslist - Get existing MSLs
+    2019-02-05.172337 INFO: Sub_Get_TEMSes - Get list of TEMS servers
+    2019-02-05.172337 INFO: Main - Argument "-n" not set. Selected agents on all TEMS will be checked.
+    2019-02-05.172337 INFO: Sub_AgentStatus - Get Agents status
+    2019-02-05.172337 INFO: Main - Get data for all agents of type "*LINUX_SYSTEM" , product code = LZ
+    2019-02-05.172337 INFO: Main - On HUB_TEMSLAB
+    2019-02-05.172337 INFO: Main - On REMOTE_LAB
+    2019-02-05.172337 INFO: Main - Get data for all agents of type "*NT_SYSTEM" , product code = NT
+    2019-02-05.172337 INFO: Main - On HUB_TEMSLAB
+    2019-02-05.172337 INFO: Main - On REMOTE_LAB
+    2019-02-05.172337 WARNING: Main -  Sub_CreatePaylaodGetDataFromTEMA did not returned any data for REMOTE1_LAB
+    2019-02-05.172337 INFO: Sub_AgentStatus - Get Agents status
+    2019-02-05.172337 INFO: Sub_AnalyseOutputs - Start analysis.. 
+    2019-02-05.172337 INFO: Sub_AnalyseOutputs - Analysing responsive agents... 
+    2019-02-05.172337 INFO: Sub_AnalyseOutputs - Analysing if NOT responsive... 
+    itaipu000:LZ                     ;LZ;Y;NO Response   ;Y;HUB_TEMSLAB
+    krakow111:LZ                     ;LZ;Y;NO Response   ;Y;HUB_TEMSLAB
+    niagara12:LZ                     ;LZ;Y;NO Response   ;Y;HUB_TEMSLAB
+    wisla1223:LZ                     ;LZ;Y;NO Response   ;Y;REMOTE_LAB
+    wisla0011:LZ                     ;LZ;Y;NO Response   ;Y;REMOTE_LAB
+    iguazu124:LZ                     ;LZ;Y;NO Response   ;N;REMOTE_LAB
+    2019-02-05.172337 INFO: Sub_AnalyseOutputs - Counting offline... 
+    No not responsive agents found; ; ; ; ;
+    2019-02-05.172337 INFO: Sub_AnalyseOutputs - Result NOT Responsive = 6
+    2019-02-05.172337 INFO: Sub_AnalyseOutputs - Result OFF-LINE       = 0
+    2019-02-05.172337 INFO: Sub_AnalyseOutputs - Result Responsive     = 3
+    2019-02-05.172337 INFO: Logs created:
+    2019-02-05.172337 INFO:    /opt/IBM/ITM/logs/checkresp.messages-0.log
+    2019-02-05.172337 INFO:    /opt/IBM/ITM/logs/checkresp.summary.log 
+    2019-02-05.172337 INFO:    /opt/IBM/ITM/logs/checkresp.responsive.log 
+    2019-02-05.172337 INFO:    /opt/IBM/ITM/logs/checkresp.notresponsive.log 
+    2019-02-05.172337 INFO: Sub_AnalyseOutputs - Finished analysing... RC 0, -0 
+    2019-02-05.172337 INFO: Message log created:
+    2019-02-05.172337 INFO:   /opt/IBM/ITM/logs/checkresp.messages-0.log 
+    2019-02-05.172337 INFO: Procedure "/tmp/test.pl" end
 
-..
-...
-...
