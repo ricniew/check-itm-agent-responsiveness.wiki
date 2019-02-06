@@ -2,7 +2,7 @@
 
 [2. CONSIDERATIONS](#2-considerations)
 
-[2.1 Interpreting output](#2.1-interpreting-output)
+[2.1 Interpreting output](#interpreting-output)
 
 [4 Prerequisites](#4-prerequisites)
 
