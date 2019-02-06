@@ -157,4 +157,4 @@ The files created are:
 | LOGDIR/logs/checkresp.responsive.log | List of responsive agents| 
 | LOGDIR/logs/checkresp.notresponsive.log | List of not-responsive agents|  
 
-Check logs or run the procedure with "-pr" argument (messages are written to STDOUT) and check for errors reported.
+Check logs or run the procedure with "-pr" argument (messages are written to STDOUT) and check procedure flow and any PERL errors reported.
