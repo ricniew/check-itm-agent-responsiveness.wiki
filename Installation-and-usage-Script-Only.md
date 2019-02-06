@@ -1,8 +1,8 @@
-[1. DOWNLOAD TOOL](#1.-download-tool)
+[1. DOWNLOAD TOOL](#1-download-tool)
 
 [2. CONSIDERATIONS](#2-considerations)
 
-[2.1 Interpreting output](#interpreting-output)
+[2.1 Interpreting output](#2-interpreting-output)
 
 [4 Prerequisites](#4-prerequisites)
 
