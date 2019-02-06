@@ -1,8 +1,8 @@
 [1. DOWNLOAD TOOL](#1.-download-tool)
 
-[2 How it works](#2-how-it-works)
+[2. CONSIDERATIONS](#2.-considerations)
 
-[3 Supported Operating System](#3-supported-operating-system)
+[2.1 Interpreting output](#2.1-interpreting-output)
 
 [4 Prerequisites](#4-prerequisites)
 
