@@ -84,9 +84,9 @@ Depending on the parameters used and the amount of existing agents it can take u
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      (by default all agents defined by the "-t" parameter are checked on all existing TEMS)\
 >&nbsp;&nbsp;&nbsp;&nbsp;  -t : Agent type (e.g "ux lz" (no default set)\
 >&nbsp;&nbsp;&nbsp;&nbsp;  -l : Log file home directory (Default is ITMHOME/logs)\
->&nbsp;&nbsp;&nbsp;&nbsp;  -o : SQL Timeout value (default is 60 = 1min)\
->&nbsp;&nbsp;&nbsp;&nbsp;  -pr:  Print results to STDOUT (not set by default)\
->&nbsp;&nbsp;&nbsp;&nbsp;  -h :  Display help
+>&nbsp;&nbsp;&nbsp;&nbsp;  -o &nbsp;: SQL Timeout value (default is 60 = 1min)\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -pr&nbsp;: Print results to STDOUT (not set by default)\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -h : Display help
 
 ### 3.2 Sample executions
 * Verify all OS agent's health (nt ux lz). This would be the one mostly used.
