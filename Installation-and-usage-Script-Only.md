@@ -143,7 +143,7 @@ Depending on the parameters used and the amount of existing agents it can take u
     2019-02-05.172337 INFO:   /opt/IBM/ITM/logs/checkresp.messages-0.log 
     2019-02-05.172337 INFO: Procedure "check-resp.pl" end
 
-## 3. TROUBLESHOOTING
+## 3. TROUBLESHOOTING (files created)
 
 The files created are:
 
