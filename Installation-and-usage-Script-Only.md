@@ -107,7 +107,7 @@ Depending on the parameters used and the amount of existing agents it can take u
       check_resp.pl -s https://10.23.144.213 -p 3661 -u sysadmin -w sysadpw -t ux lz -o 30
 
 ### 3.3 Sample output
-    sles1164:/opt/IBM/ITM/logs # /tmp/test.pl -s 192.168.65.111 -t lz nt -u sysadmin -w asdfsadf -l /opt/IBM/ITM/logs -pr
+    sles1164:/opt/IBM/ITM/logs # check-resp.pl -s 192.168.65.111 -t lz nt -u sysadmin -w sysadmpw -l /opt/IBM/ITM/logs -pr
     2019-02-05.172337 INFO: Procedure "/tmp/test.pl" Version V3.3 started. LOG Home is /opt/IBM/ITM/logs/
     2019-02-05.172337 INFO: Sub_AgentMslist - Get existing MSLs
     2019-02-05.172337 INFO: Sub_Get_TEMSes - Get list of TEMS servers
@@ -131,7 +131,6 @@ Depending on the parameters used and the amount of existing agents it can take u
     wisla0011:LZ                     ;LZ;Y;NO Response   ;Y;REMOTE_LAB
     iguazu124:LZ                     ;LZ;Y;NO Response   ;N;REMOTE_LAB
     2019-02-05.172337 INFO: Sub_AnalyseOutputs - Counting offline... 
-    No not responsive agents found; ; ; ; ;
     2019-02-05.172337 INFO: Sub_AnalyseOutputs - Result NOT Responsive = 6
     2019-02-05.172337 INFO: Sub_AnalyseOutputs - Result OFF-LINE       = 0
     2019-02-05.172337 INFO: Sub_AnalyseOutputs - Result Responsive     = 3
