@@ -14,6 +14,8 @@
 
 [3.3 Sample output](#33-sample-output)
 
+[4 TROUBLESHOOTING](#4-troubleshooting)
+
 
 
 
@@ -143,7 +145,7 @@ Depending on the parameters used and the amount of existing agents it can take u
     2019-02-05.172337 INFO:   /opt/IBM/ITM/logs/checkresp.messages-0.log 
     2019-02-05.172337 INFO: Procedure "/tmp/test.pl" end
 
-## 3. Troubleshooting
+## 3. TROUBLESHOOTING
 
 The files created are:
 
