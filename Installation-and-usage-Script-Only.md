@@ -75,18 +75,18 @@ Depending on the parameters used and the amount of existing agents it can take u
 ### 3.1 Syntax
 
 >   check_resp.pl {-s host} [-p port] {-u username} {-w userpass} {-n temsname} {-t agt type} [-l dir] [-o timeout] [-pr] [-h]\
->&nbsp;&nbsp;&nbsp;&nbsp;  -s : Protocol and Hostname or IP address of the SOAP HUB\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -s &nbsp;: Protocol and Hostname or IP address of the SOAP HUB\
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   (e.g. HTTP://host, HTTP://10.12.33.123). Only HTTP and HTTPS are supported..\
->&nbsp;&nbsp;&nbsp;&nbsp;  -p : Port of the SOAP HUB. (default is 1920)\
->&nbsp;&nbsp;&nbsp;&nbsp;  -u : Soap user\
->&nbsp;&nbsp;&nbsp;&nbsp;  -w : Soap user pw\
->&nbsp;&nbsp;&nbsp;&nbsp;  -n : TEMS name you want to check agents on (RTEMS_01). \
->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      (by default all agents defined by the "-t" parameter are checked on all existing TEMS)\
->&nbsp;&nbsp;&nbsp;&nbsp;  -t : Agent type (e.g "ux lz" (no default set)\
->&nbsp;&nbsp;&nbsp;&nbsp;  -l : Log file home directory (Default is ITMHOME/logs)\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -p &nbsp;: Port of the SOAP HUB. (default is 1920)\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -u &nbsp;: Soap user\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -w &nbsp;: Soap user pw\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -n &nbsp;: TEMS name you want to check agents on (RTEMS_01). \
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;      (by default all agents defined by the "-t" parameter are checked on all existing TEMS)\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -t &nbsp;: Agent type (e.g "ux lz" (no default set)\
+>&nbsp;&nbsp;&nbsp;&nbsp;  -l &nbsp;: Log file home directory (Default is ITMHOME/logs)\
 >&nbsp;&nbsp;&nbsp;&nbsp;  -o &nbsp;: SQL Timeout value (default is 60 = 1min)\
 >&nbsp;&nbsp;&nbsp;&nbsp;  -pr&nbsp;: Print results to STDOUT (not set by default)\
->&nbsp;&nbsp;&nbsp;&nbsp;  -h : Display help
+>&nbsp;&nbsp;&nbsp;&nbsp;  -h &nbsp;: Display help
 
 ### 3.2 Sample executions
 * Verify all OS agent's health (nt ux lz). This would be the one mostly used.
