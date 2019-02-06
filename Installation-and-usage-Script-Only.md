@@ -67,7 +67,7 @@ Depending on the parameters used and the amount of existing agents it can take u
 >&nbsp;&nbsp;&nbsp;&nbsp;  -pr Print results to STDOUT (not set by default)\
 >&nbsp;&nbsp;&nbsp;&nbsp;  -h  Display help
 
-###3.2 Sample  executions
+### 3.2 Sample executions
 * Verify all OS agent's health (nt ux lz). This would be the one mostly used.
 
       check_resp.pl -s http://hubtems -p 1920 -u sysadmin -t nt ux lz
@@ -84,7 +84,7 @@ Depending on the parameters used and the amount of existing agents it can take u
 
       check_resp.pl -s https://10.23.144.213 -p 3661 -u sysadmin -w sysadpw -t ux lz -o 30
 
-### SAMPLE output
+### 3.3 Sample output
     sles1164:/opt/IBM/ITM/logs # /tmp/test.pl -s 192.168.65.111 -t lz nt -u sysadmin -w asdfsadf -l /opt/IBM/ITM/logs -pr
     2019-02-05.172337 INFO: Procedure "/tmp/test.pl" Version V3.3 started. LOG Home is /opt/IBM/ITM/logs/
     2019-02-05.172337 INFO: Sub_AgentMslist - Get existing MSLs
@@ -122,4 +122,17 @@ Depending on the parameters used and the amount of existing agents it can take u
     2019-02-05.172337 INFO: Message log created:
     2019-02-05.172337 INFO:   /opt/IBM/ITM/logs/checkresp.messages-0.log 
     2019-02-05.172337 INFO: Procedure "/tmp/test.pl" end
+
+## 3. Troubleshoting
+
+The files created are:
+
+| File        | Description |
+| ----------- | ----------- |
+| LOGDIR/checkresp.messages-0.log | Procedure message flow |
+| LOGDIR/checkresp.messages-1.log | Procedure message flow previous run|
+| LOGDIR/checkresp.summary.log | Summary results |
+| LOGDIR/logs/checkresp.responsive.log | List of responsive agents| 
+| LOGDIR/logs/checkresp.notresponsive.log | List of not-responsive agents|  
+
 
