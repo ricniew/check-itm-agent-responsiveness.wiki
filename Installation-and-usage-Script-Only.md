@@ -1,13 +1,15 @@
-[1. DOWNLOAD TOOL](#1-download-tool)
-
+[1. INSTALLATION](#1-installation)
+[1.1 Download tool](#11-download-tool)
 [2. CONSIDERATIONS](#2-considerations)
-
 [2.1 Interpreting output](#21-interpreting-output)
+[2.2 Run time](#22-run-time)
+[3 Usage](#21-interpreting-output)
 
 
 
 
-## 1. DOWNLOAD TOOL
+## 1. INSTALLATION
+###1.1 DOWNLOAD TOOL
 1. If you did not done it already download the latest release of this tool: ????????????? 
 1. The zip downloaded contains the following files:
     * Readme
@@ -52,7 +54,7 @@ When StaA= "N" and Responsiveness= "NO response" this could have the following r
 
 You may consider agents as not-responsive when **StaA**= "Y" and **Responsiveness**= "NO response". Eventually further selective analysis can be performed in case of StaA="N" (for example when agent was not stopped manually).
 
-### 2.1 Runtime
+### 2.2 Runtime
 
 Depending on the parameters used and the amount of existing agents it can take up 20 minutes until procedure is finished. If you not set the "-n" parameter all agent's types ("-t" parameter) are checked for the entire environment. This will take time. 
 
