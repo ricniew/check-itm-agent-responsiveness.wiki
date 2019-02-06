@@ -22,6 +22,7 @@
 1. Unzip K55.zip
 1. Navigate into the "K55 Agent Responsiveness\scripts\common" directory
 
+
 ## 2. CONSIDERATIONS
 
 ### 2.1 Interpreting output
@@ -49,18 +50,17 @@ Please note that responsive agents are not reported (but you can modify the proc
 
 When StaA= "N" and Responsiveness= "NO response" this could have the following reasons:
 
-1. In big environments with thousand of agents it is normal that agents are stopped (for example because of a maintenance window). In this specific case it could be that just after the real time data request the agent was stopped manually, hence no data was send back to the TEMS. Thus the tool assumes that agent is not responsive and no further checks are performed (to reduce the run time). Therefore you need to execute this script twice: _start, wait 15 min and execute it again_. Then compare both outputs and consider only those agent as not-responsive which are reported in both runs.
+1. In big environments with thousand of agents it is normal that agents are stopped (for example because of a maintenance window). In this specific case it could be that just after the real time data request the agent was stopped manually, hence no data was send back to the TEMS. The tool assumes that agent is not responsive and no further checks are performed (to reduce the run time). Therefore you need to execute this script twice: _start, wait 15 min and execute it again_. Then compare both outputs and mark only those agent as not-responsive which are reported in both runs.
 
 1. Agent timed out after data was requested. Here no further actions are required. The MS-OFFLINE situation will trigger this event and your defined "Agent Offline Process" takes place.
 
 **Conclusion:**
 
-You may consider agents as not-responsive when **StaA**= "Y" and **Responsiveness**= "NO response". Eventually further selective analysis can be performed in case of StaA="N" (for example when agent was not stopped manually).
+You may consider agents as not-responsive only when **StaA**= "Y" and **Responsiveness**= "NO response". Eventually further selective analysis can be performed in case of StaA="N" (for example when agent was not stopped manually).
 
 ### 2.2 Runtime
 
 Depending on the parameters used and the amount of existing agents it can take up 20 minutes until procedure is finished. If you not set the "-n" parameter all agent's types ("-t" parameter) are checked for the entire environment. This will take time. 
-
 
 
 ## 3. USAGE
