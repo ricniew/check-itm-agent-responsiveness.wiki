@@ -1,8 +1,13 @@
 [1. INSTALLATION](#1-installation)
+
 [1.1 Download tool](#11-download-tool)
+
 [2. CONSIDERATIONS](#2-considerations)
+
 [2.1 Interpreting output](#21-interpreting-output)
+
 [2.2 Run time](#22-run-time)
+
 [3 Usage](#21-interpreting-output)
 
 
