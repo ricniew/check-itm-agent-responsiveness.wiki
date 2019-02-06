@@ -1,4 +1,4 @@
-[1. DOWNLOAD TOOL](#1.-DOWNLOAD-TOOL)
+[1. DOWNLOAD TOOL](#1.-download-tool)
 
 [2 How it works](#2-how-it-works)
 
