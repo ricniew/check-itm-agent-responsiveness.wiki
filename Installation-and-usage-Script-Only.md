@@ -1,6 +1,6 @@
 [1. DOWNLOAD TOOL](#1.-download-tool)
 
-[2 CONSIDERATIONS](#2-considerations)
+[2. CONSIDERATIONS](#2-considerations)
 
 [2.1 Interpreting output](#2.1-interpreting-output)
 
