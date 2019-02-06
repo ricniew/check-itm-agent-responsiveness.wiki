@@ -23,13 +23,17 @@
 
 ## 1. INSTALLATION
 
-1. If you did not done it already [download](http://adsf) the latest release of this tool.
+1. If you did not done it already [download](http://adsf) the latest release of this tool on the host where you want to install the Agent Builder Customer agent
 1. The zip downloaded contains the following files:
     * Readme
-    * Agentbuilder archive
-    * xxxxxx
+    * Agentbuilder archive K55.[zip,tar]
 
-1. Unzip K55.zip
+1. Unpack archive
+
+* Windows: Use your favorite file archiver (for example 7zip) to unpack file K55.zip
+
+* Unix/Linux: Use 'tar -xvf k55.tar'
+
 1. Navigate into the "K55 Agent Responsiveness\scripts\common" directory
 
 
@@ -37,7 +41,13 @@
 
 ### 2.1 Initial Configuration
 
-???????
+To configure the agent, run:
+    /opt/IBM/ITM/bin/itmcmd config -A 55
+To start the agent, run:
+    /opt/IBM/ITM/bin/itmcmd agent start 55
+To stop the agent, run:
+    /opt/IBM/ITM/bin/itmcmd agent stop 55
+
 
 ### 2.2 Advanced configuration]
 
