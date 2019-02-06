@@ -1,7 +1,5 @@
 [1. INSTALLATION](#1-installation)
 
-[1.1 Download tool](#11-download-tool)
-
 [2. CONSIDERATIONS](#2-considerations)
 
 [2.1 Interpreting output](#21-interpreting-output)
@@ -14,8 +12,8 @@
 
 
 ## 1. INSTALLATION
-###1.1 DOWNLOAD TOOL
-1. If you did not done it already download the latest release of this tool: ????????????? 
+
+1. If you did not done it already [download](http://adsf) the latest release of this tool.
 1. The zip downloaded contains the following files:
     * Readme
     * Agentbuilder archive
