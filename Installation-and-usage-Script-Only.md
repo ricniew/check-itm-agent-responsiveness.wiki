@@ -2,11 +2,8 @@
 
 [2. CONSIDERATIONS](#2-considerations)
 
-[2.1 Interpreting output](#2-interpreting-output)
+[2.1 Interpreting output](#2.1-interpreting-output)
 
-[4 Prerequisites](#4-prerequisites)
-
-[2 Installation and Usage ](#2-installation-and-usage)
 
 
 
