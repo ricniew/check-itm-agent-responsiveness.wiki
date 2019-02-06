@@ -1,3 +1,15 @@
+[1. DOWNLOAD TOOL](#1.-DOWNLOAD-TOOL)
+
+[2 How it works](#2-how-it-works)
+
+[3 Supported Operating System](#3-supported-operating-system)
+
+[4 Prerequisites](#4-prerequisites)
+
+[2 Installation and Usage ](#2-installation-and-usage)
+
+
+
 ## 1. DOWNLOAD TOOL
 1. If you did not done it already download the latest release of this tool: ????????????? 
 1. The zip downloaded contains the following files:
