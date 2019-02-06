@@ -18,7 +18,7 @@
 
 [4.2 Run time](#42-run-time)
 
-[5 TROUBLESHOOTING and files created](#5-troubleshooting-and-files-created)
+[5. TROUBLESHOOTING and files created](#5-troubleshooting-and-files-created)
 
 
 ## 1. INSTALLATION
