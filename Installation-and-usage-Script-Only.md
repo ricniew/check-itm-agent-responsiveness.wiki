@@ -50,9 +50,7 @@ Depending on the parameters used and the amount of existing agents it can take u
 
 
 ## 3. USAGE
-### SYNTAX
-
-Syntax:
+### 3.1 Syntax
 
 >   check_resp.pl {-s host} [-p port] {-u username} {-w userpass} {-n temsname} {-t agt type} [-l dir] [-o timeout] [-pr] [-h]\
 >&nbsp;&nbsp;&nbsp;&nbsp;  -s  Protocol and Hostname or IP address of the SOAP HUB\
@@ -69,8 +67,8 @@ Syntax:
 >&nbsp;&nbsp;&nbsp;&nbsp;  -pr Print results to STDOUT (not set by default)\
 >&nbsp;&nbsp;&nbsp;&nbsp;  -h  Display help
 
-### SAMPLE executions
-* Verify all OS agent's health (nt ux lz)
+###3.2 Sample  executions
+* Verify all OS agent's health (nt ux lz). This would be the one mostly used.
 
       check_resp.pl -s http://hubtems -p 1920 -u sysadmin -t nt ux lz
 * Verify all Log file agent's health (lo) and print results to STDOUT
