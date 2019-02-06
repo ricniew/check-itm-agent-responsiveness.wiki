@@ -123,7 +123,7 @@ Depending on the parameters used and the amount of existing agents it can take u
     2019-02-05.172337 INFO:   /opt/IBM/ITM/logs/checkresp.messages-0.log 
     2019-02-05.172337 INFO: Procedure "/tmp/test.pl" end
 
-## 3. Troubleshoting
+## 3. Troubleshooting
 
 The files created are:
 
@@ -135,4 +135,4 @@ The files created are:
 | LOGDIR/logs/checkresp.responsive.log | List of responsive agents| 
 | LOGDIR/logs/checkresp.notresponsive.log | List of not-responsive agents|  
 
-
+Check logs or run the procedure with "-pr" argument (messages are written to STDOUT) and check for errors reported.
