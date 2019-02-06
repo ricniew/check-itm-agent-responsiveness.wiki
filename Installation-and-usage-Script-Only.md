@@ -6,7 +6,12 @@
 
 [2.2 Run time](#22-run-time)
 
-[3 Usage](#21-interpreting-output)
+[3 USAGE](#3-usage)
+
+[3.1 Syntax](#31-syntax)
+
+[3.2 Sample executions](#32-sample-executions)
+[3.3 Sample output](#33-sample-output)
 
 
 
