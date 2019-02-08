@@ -26,13 +26,14 @@
 1. If you did not done it already [download](http://adsf) the latest release of this tool on the host where you want to install the Agent Builder Customer agent
 1. The zip downloaded contains the following files:
     * Readme
-    * Agentbuilder archive K55.[zip,tar]
+    * Agentbuilder Custom Agent install package smai-agent_responsiveness-[version][zip,tgz]
+    * Agentbuilder project AgentResponsiveness.zip
 
 1. Unpack archive
 
-* Windows: Use your favorite file archiver (for example 7zip) to unpack file K55.zip
+* Windows: Use your favorite file archiver (for example 7zip) to unpack file smai-agent_responsiveness-[version][zip,tgz]
 
-* Unix/Linux: Use 'tar -xvf k55.tar'
+* Unix/Linux: Use 'tar -xvf smai-agent_responsiveness-[version]tgz' (dependig of your tar command version you uncompress it before using gunzip)
 
 1. Navigate into the "K55 Agent Responsiveness\scripts\common" directory
 
