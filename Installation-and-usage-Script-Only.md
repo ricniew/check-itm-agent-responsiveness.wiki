@@ -36,27 +36,27 @@
 ### 2.1 Interpreting output
 Please note that responsive agents are not reported to STDOUT (but you can modify the procedure to do so). The output of the procedure for the not-responsive agents is the following (output files are described here [files created](#4-troubleshooting-and-files-created) ):
 
-    Managed System                    PC   StaB  Responsiveness   StaB  TEMS 
-    --------------                    --   ----  --------------   ----  ----
-    itaipu000:LZ                     ;LZ  ;Y    ;NO Response     ;Y    ;HUB_TEMSLAB
-    krakow111:LZ                     ;LZ  ;Y    ;NO Response     ;N    ;HUB_TEMSLAB
+    ManagedSystemName       ProductCode StatusB ResponsiveStatus   StatusA  ManagingSystem
+    --------------          ----------- ------- ----------------   -------  --------------
+    itaipu000:LZ            ;LZ         ;Y      ;NO Response       ;Y       ;HUB_TEMSLAB
+    krakow111:LZ            ;LZ         ;Y      ;NO Response       ;N       ;HUB_TEMSLAB
 
 **Where:**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Managed System  = _Managed System Name_
+&nbsp;&nbsp;&nbsp;&nbsp;ManagedSystemName  = _Managed System Name_
 
-&nbsp;&nbsp;&nbsp;&nbsp;PC              = _Product Code_
+&nbsp;&nbsp;&nbsp;&nbsp;ProductCode        = _Product Code_
 
-&nbsp;&nbsp;&nbsp;&nbsp;StaB            = _Status Before Real Time Date Request (Y= on line; N= offline)_
+&nbsp;&nbsp;&nbsp;&nbsp;StatusB            = _Status Before Real Time Date Request (Y= on line; N= offline)_
 
-&nbsp;&nbsp;&nbsp;&nbsp;Responisiveness = _Responsiveness Status_
+&nbsp;&nbsp;&nbsp;&nbsp;ResponseStatus     = _Responsiveness Status_
 
-&nbsp;&nbsp;&nbsp;&nbsp;StaA            = _Status After Real Time Date Request  (Y= on line; N= offline)_
+&nbsp;&nbsp;&nbsp;&nbsp;StatusA            = _Status After Real Time Date Request  (Y= on line; N= offline)_
 
-&nbsp;&nbsp;&nbsp;&nbsp;TEMS            = _TEMS agent is connected with_
+&nbsp;&nbsp;&nbsp;&nbsp;ManagingSystem     = _TEMS agent is connected with_
 
 
-When StaA= "N" and Responsiveness= "NO response" this could have the following reasons:
+When StatusA= "N" and ResponseStatus= "NO response" this could have the following reasons:
 
 1. In big environments with thousand of agents it is normal that agents are stopped (for example because of a maintenance window). In this specific case it could be that just after the real time data request the agent was stopped manually, hence no data was send back to the TEMS. The tool assumes that agent is not responsive and no further checks are performed (to reduce the run time). Therefore you need to execute this script twice: _start, wait 15 min and execute it again_. Then compare both outputs and mark only those agent as not-responsive which are reported in both runs.
 
@@ -64,7 +64,7 @@ When StaA= "N" and Responsiveness= "NO response" this could have the following r
 
 **Conclusion:**
 
-You may consider agents as not-responsive only when **StaA**= "Y" and **Responsiveness**= "NO response". Eventually further selective analysis can be performed in case of StaA="N" (for example when agent was not stopped manually).
+You may consider agents as not-responsive only when **StatusA**= "Y" and **ResponseStatus**= "NO response". Eventually further selective analysis can be performed in case of StatusA="N" (for example when agent was not stopped manually).
 
 ### 2.2 Runtime
 
