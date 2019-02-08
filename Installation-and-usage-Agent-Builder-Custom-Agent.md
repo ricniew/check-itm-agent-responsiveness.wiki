@@ -182,7 +182,7 @@ The Tivoli Enterprise Portal view for the not-responsive agents (Navigator item 
 &nbsp;&nbsp;&nbsp;&nbsp;ManagingSystem     = _TEMS agent is connected with_
 
 
-When StatusA= "N" and ResponseStatus= "NO response" this could have the following reasons:
+<u>When StatusA= "N" and ResponseStatus= "NO response" this could have the following reasons:<u>
 
 1. In big environments with thousand of agents it is normal that agents are stopped (for example because of a maintenance window). In this specific case it could be that just after the real time data request the agent was stopped manually, hence no data was send back to the TEMS. The tool assumes that agent is not responsive and no further checks are performed (to reduce the run time). Therefore you need to use the "Consecutive True Intervals" setting in the situation definition. Then you will only get alerts when agent did not respond two times in a row. 
 
