@@ -34,7 +34,7 @@
 ## 2. CONSIDERATIONS
 
 ### 2.1 Interpreting output
-Please note that responsive agents are not reported (but you can modify the procedure to do so). The output of the procedure for the not-responsive agents is the following:
+Please note that responsive agents are not reported to StDOUT (but you can modify the procedure to do so). The output of the procedure for the not-responsive agents is the following (output files are described here [files created](#4-troubleshooting-and-files-created) ):
 
     Managed System                    PC   StaB  Responsiveness   StaB  TEMS 
     --------------                    --   ----  --------------   ----  ----
