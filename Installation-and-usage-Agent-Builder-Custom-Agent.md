@@ -197,8 +197,12 @@ When StatusA= "N" and ResponseStatus= "NO response" this could have the followin
 You may consider agents as not-responsive only when **StatusA**= "Y" and **ResponseStatus**= "NO response". Eventually further selective analysis can be performed in case of StatusA="N".
 
 <u> **SAMPLE Situations**<u> 
+1. Situation to be alerted for not-responsive agents (critical)
 
+    ![sitcrit](https://user-images.githubusercontent.com/22491423/52493039-d77a1080-2bca-11e9-827a-e4d15fbc99f7.png)
+1. Situation to be alerted when agent "eventually" wen offline after realtime data request (warning)
 
+    ![sitwarn](https://user-images.githubusercontent.com/22491423/52493095-f24c8500-2bca-11e9-9c28-89d2a6d8a8a2.png)
 
 ### 3.2 Workspaces
 
