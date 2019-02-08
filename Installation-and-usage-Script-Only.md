@@ -36,7 +36,7 @@
 ### 2.1 Interpreting output
 Please note that responsive agents are not reported to STDOUT (but you can modify the procedure to do so). The output of the procedure for the not-responsive agents is the following (output files are described here [files created](#4-troubleshooting-and-files-created) ):
 
-    ManagedSystemName       ProductCode StatusB ResponsiveStatus   StatusA  ManagingSystem
+    ManagedSystemName       ProductCode StatusB ResponseStatus     StatusA  ManagingSystem
     --------------          ----------- ------- ----------------   -------  --------------
     itaipu000:LZ            ;LZ         ;Y      ;NO Response       ;Y       ;HUB_TEMSLAB
     krakow111:LZ            ;LZ         ;Y      ;NO Response       ;N       ;HUB_TEMSLAB
