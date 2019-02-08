@@ -44,7 +44,7 @@
 
 Agent can be configured either using cmd line (itmcmd config) or the GUI based configuration (itmcmd manage)
 
-COMMAND LINE:
+**Configure using CMD line:**
 
 To configure the agent, run:
 
@@ -56,7 +56,75 @@ To stop the agent, run:
 
     >/opt/IBM/ITM/bin/itmcmd agent stop 55
 
-GUI:
+Sample configuration run:
+
+    /opt/IBM/ITM/bin/itmcmd config -A 55
+    Agent configuration started...
+    Edit "Monitoring Agent for Agent Responsiveness" settings? [ 1=Yes, 2=No ] (default is: 1): 
+    
+    MyGlobalConfig : 
+    Generell settings
+    
+    HUB TEMS hostname or IP address
+    hubhost (default is: itm63s113): itm63s113
+    HUB TEMS SOAP port (defaults are HTTP:1920 HTTPS:3661)
+    soapport (default is: 1920): 
+    Log directory where outputs should be saved (usually ITM logs folder)
+    logdir (default is: /opt/IBM/ITM/logs): /opt/IBM/ITM/logs
+    ITM user allowed to run SOAP queries
+    user (default is: sysadmin): sysadmin
+    ITM user password
+    Enter password (default is: ***):  
+    Re-type : password (default is: ***):  
+    
+    
+    ResponsivenessNode : 
+    A unique name, for example the TEMS ID set in the "TEMS Node ID" parameter
+
+    'ResponsivenessNode' settings:  ResponsivenessNode=null 
+    Edit 'ResponsivenessNode' settings, [1=Add, 2=Edit, 3=Del, 4=Next, 5=Exit] (default is: 5): 1
+    ResponsivenessNode (default is: ): HUB_TEMSLAB
+    Tivoli Managing Server node id (CMS_NODEID variable)
+    TEMS Node ID (default is: ): HUB_TEMSLAB
+    Agent type a responsive check should be performed for (e.g. lz nt ux)
+    Agent Type (default is: ): lz nt
+    
+    'ResponsivenessNode' settings:  ResponsivenessNode=null 
+    Edit 'ResponsivenessNode' settings, [1=Add, 2=Edit, 3=Del, 4=Next, 5=Exit] (default is: 5): 1
+    ResponsivenessNode (default is: ): REMOTE1_LAB
+    Tivoli Managing Server node id (CMS_NODEID variable)
+    TEMS Node ID (default is: ): REMOTE1_LAB
+    Agent type a responsive check should be performed for (e.g. lz nt ux)
+    Agent Type (default is: ): lz nt
+    
+    'ResponsivenessNode' settings:  ResponsivenessNode=null 
+    Edit 'ResponsivenessNode' settings, [1=Add, 2=Edit, 3=Del, 4=Next, 5=Exit] (default is: 5): 
+    
+    
+    Will this agent connect to a TEMS? [1=YES, 2=NO] (Default is: 1): 
+    
+    Network Protocol [ip, sna, ip.pipe, ip.spipe, ip6, ip6.pipe or ip6.spipe] (Default is: ip.pipe): 
+    
+         Now choose the next protocol from one of these:                            
+         - ip
+         - sna
+         - ip.spipe
+         - ip6
+         - ip6.pipe
+         - ip6.spipe
+         - 0 for none                                                               
+    Network Protocol 2 (Default is: 0): 
+    TEMS Host Name for IPv4 (Default is: sles1164): 
+    IP.PIPE Port Number (Default is: 1918): 
+    Enter name of KDC_PARTITION (Default is: null): 
+    
+    Configure connection for a secondary TEMS? [1=YES, 2=NO] (Default is: 2): 
+    Enter Optional Primary Network Name or 0 for "none" (Default is: 0): 
+    Disable HTTP? [1=YES, 2=NO] (Default is: 2): 
+    Agent configuration completed...
+    
+**Configure using GUI:**
+
 1. Run ITMHOME/bin/itmcmd manage &
 
 1. Select configure
