@@ -213,15 +213,7 @@ Here some examples:
 
 ![imagealert](https://user-images.githubusercontent.com/22491423/52477347-d54f8c00-2ba1-11e9-95cb-a6afe1159269.png)
 
-## 4. CONSIDERATIONS
-
-????
-
-### 4.1 Interpreting results
-
-????
-
-### 4.2 Run time
+## 4 RUNTIME
 
 ????
 
