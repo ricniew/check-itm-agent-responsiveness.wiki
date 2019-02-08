@@ -42,6 +42,9 @@
 
 ### 2.1 Initial Configuration
 
+Agent can be configured either using cmd line (itmcmd config) or the GUI based configuration (itmcmd manage)
+
+COMMAND LINE:
 To configure the agent, run:
     /opt/IBM/ITM/bin/itmcmd config -A 55
 To start the agent, run:
@@ -49,6 +52,22 @@ To start the agent, run:
 To stop the agent, run:
     /opt/IBM/ITM/bin/itmcmd agent stop 55
 
+GUI:
+1. Run ITMHOME/bin/itmcmd manage &
+1. Select configure
+
+    ![guiconfig1](https://user-images.githubusercontent.com/22491423/52477988-28c2d980-2ba4-11e9-870b-e6d75d7c032b.png)
+1. Insert values required and click **next**
+
+    ![guiconfig2](https://user-images.githubusercontent.com/22491423/52478094-8d7e3400-2ba4-11e9-8ac2-007348f54d89.png)
+
+1. Configure your sub node settings click **OK**. Note: Best practice is to use "ResponisvenessNode" equal to "TEMS Node ID"
+
+    ![guiconfig3](https://user-images.githubusercontent.com/22491423/52478192-e5b53600-2ba4-11e9-9acd-cd262488b1b7.png)
+
+1. Configure TEMS connection and click **OK**. Note: Best practice is to use "ResponisvenessNode" equal to "TEMS Node ID"
+
+    ![guiconfig4](https://user-images.githubusercontent.com/22491423/52478340-607e5100-2ba5-11e9-92e6-473c6340cc53.png)
 
 ### 2.2 Advanced configuration]
 
@@ -65,7 +84,7 @@ To stop the agent, run:
 There are no workspaces defined by default. But you can easily created one using Tivoli Enterprise Portal.
 Here some examples:
 
-![imageworkspace](https://user-images.githubusercontent.com/22491423/52477232-7d188a00-2ba1-11e9-96d2-04497bdcd800.png)
+![image](https://user-images.githubusercontent.com/22491423/52477633-ea78ea80-2ba2-11e9-9a8a-2d957d60d1e4.png)
 
 ![imagealert](https://user-images.githubusercontent.com/22491423/52477347-d54f8c00-2ba1-11e9-95cb-a6afe1159269.png)
 
