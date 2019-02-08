@@ -211,7 +211,10 @@ Here some examples:
 
 ## 4 RUNTIME
 
-????
+Depending on the parameters used and the amount of existing agents it can take time until procedure is finished. The agent passes the "TEMS Node ID" configuration parameter to the script ("-n" argument ). Thus it runs the procedure for each TEMS separately and in parallel. It should not impact ITM TEMS server performance, at least it was not seen during the test for OS agents types "ux lz nt" with around 10 RTEMS and aproximatelly 600 OS agents per node.
+
+......?????
+
 
 ## 5. TROUBLESHOOTING and files created
 
