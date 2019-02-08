@@ -200,9 +200,9 @@ You may consider agents as not-responsive only when **StatusA**= "Y" and **Respo
 1. Situation to be alerted for not-responsive agents (critical)
 
     ![sitcrit](https://user-images.githubusercontent.com/22491423/52493039-d77a1080-2bca-11e9-827a-e4d15fbc99f7.png)
-1. Situation to be alerted when agent "eventually" wen offline after realtime data request (warning)
+1. Situation to be alerted when agent "eventually" went offline after realtime data request (warning)
 
-    ![sitwarn](https://user-images.githubusercontent.com/22491423/52493095-f24c8500-2bca-11e9-9c28-89d2a6d8a8a2.png)
+    ![sitwarn](https://user-images.githubusercontent.com/22491423/52493366-90404f80-2bcb-11e9-8618-c4dbf73e89e2.png)
 
 ### 3.2 Workspaces
 
