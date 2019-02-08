@@ -145,7 +145,22 @@ Sample configuration run:
 
 ### 2.2 Advanced configuration]
 
-???????
+There is a list of environment variables for the Agent Builder. Those variables control the behavior of the agent at run time. Please see Knowledge Center for Details: [List of environment variables](https://www.ibm.com/support/knowledgecenter/en/SSMKFH/com.ibm.apmaas.doc/builder/ab_ts_env_variables.htm)
+
+Because the Script Provider should run the embedded script every 5 min, following is set by default for **this **Agent:
+
+    CDP_DP_CACHE_TTL=300
+    CDP_DP_SCRIPT_TIMEOUT=300
+    CDP_DP_THREAD_POOL_SIZE=15
+    CDP_DP_REFRESH_INTERVAL=300
+    CDP_DP_IMPATIENT_COLLECTOR_TIMEOUT=10
+
+You may change if your require a different interval, for examle change 300 (sec) to 900 if yuo want the script to run every 15min.
+
+
+
+
+
 
 ## 3 CUSTOMIZATION
 
