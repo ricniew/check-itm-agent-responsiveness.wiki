@@ -66,7 +66,7 @@ When StatusA= "N" and ResponseStatus= "NO response" this could have the followin
 
 You may consider agents as not-responsive only when **StatusA**= "Y" and **ResponseStatus**= "NO response". Eventually further selective analysis can be performed in case of StatusA="N" (for example when agent was not stopped manually).
 
-### 2.2 Runtime
+### 2.2 Run time
 
 Depending on the parameters used and the amount of existing agents it can take up 20 minutes until procedure is finished. If you not set the "-n" parameter all agent's types ("-t" parameter) are checked for the entire environment. This will take time. 
 
