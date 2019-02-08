@@ -62,7 +62,8 @@ To stop the agent, run:
 
 ### 3.2 Workspaces
 
-????
+There no workspaces defined by default. But you can easily created one using Tivoli Enterprise Portal.
+Here an example
 
 ## 4. CONSIDERATIONS
 
