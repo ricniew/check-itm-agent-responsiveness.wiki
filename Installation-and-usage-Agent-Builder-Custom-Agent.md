@@ -54,16 +54,18 @@ To stop the agent, run:
 
 GUI:
 1. Run ITMHOME/bin/itmcmd manage &
+
 1. Select configure
 
-    ![guiconfig1](https://user-images.githubusercontent.com/22491423/52477988-28c2d980-2ba4-11e9-870b-e6d75d7c032b.png)
+    ![guiconfig1](https://user-images.githubusercontent.com/22491423/52478831-d46d2900-2ba6-11e9-83b0-6a5562af9750.png)
+
 1. Insert values required and click **next**
 
-    ![guiconfig2](https://user-images.githubusercontent.com/22491423/52478094-8d7e3400-2ba4-11e9-8ac2-007348f54d89.png)
+    ![guiconfig2](https://user-images.githubusercontent.com/22491423/52478755-a982d500-2ba6-11e9-9f00-664b640b1d68.png)
 
 1. Configure your sub node settings click **OK**. Note: Best practice is to use "ResponisvenessNode" equal to "TEMS Node ID"
 
-    ![guiconfig3](https://user-images.githubusercontent.com/22491423/52478192-e5b53600-2ba4-11e9-9acd-cd262488b1b7.png)
+    ![guiconfig3](https://user-images.githubusercontent.com/22491423/52478613-38432200-2ba6-11e9-9d64-9e68d1b86dde.png)
 
 1. Configure TEMS connection and click **OK**. Note: Best practice is to use "ResponisvenessNode" equal to "TEMS Node ID"
 
