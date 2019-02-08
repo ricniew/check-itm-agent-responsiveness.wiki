@@ -166,7 +166,43 @@ You may change it if your require a different interval, for example change from 
 
 ### 3.1 Situations
 
-?????
+**Considerations**
+
+The Tivoli Enterprise Portal view for the not-responsive agents is the following.
+
+    ManagedSystemName       ProductCode StatusB ResponseStatus     StatusA  ManagingSystem
+    --------------          ----------- ------- ----------------   -------  --------------
+    itaipu000:LZ            ;LZ         ;Y      ;NO Response       ;Y       ;HUB_TEMSLAB
+    krakow111:LZ            ;LZ         ;Y      ;NO Response       ;N       ;HUB_TEMSLAB
+
+**Where:**
+
+&nbsp;&nbsp;&nbsp;&nbsp;ManagedSystemName  = _Managed System Name_
+
+&nbsp;&nbsp;&nbsp;&nbsp;ProductCode        = _Product Code_
+
+&nbsp;&nbsp;&nbsp;&nbsp;StatusB            = _Status Before Real Time Date Request (Y= on line; N= offline)_
+
+&nbsp;&nbsp;&nbsp;&nbsp;ResponseStatus     = _Responsiveness Status_
+
+&nbsp;&nbsp;&nbsp;&nbsp;StatusA            = _Status After Real Time Date Request  (Y= on line; N= offline)_
+
+&nbsp;&nbsp;&nbsp;&nbsp;ManagingSystem     = _TEMS agent is connected with_
+
+
+When StatusA= "N" and ResponseStatus= "NO response" this could have the following reasons:
+
+1. In big environments with thousand of agents it is normal that agents are stopped (for example because of a maintenance window). In this specific case it could be that just after the real time data request the agent was stopped manually, hence no data was send back to the TEMS. The tool assumes that agent is not responsive and no further checks are performed (to reduce the run time). Therefore you need to use the "Consecutive True Intervals" setting in the situation definition. Then you will only get alerts when agent did not respond two times in a row. 
+
+1. Agent times out after data was requested. Here no further actions are required. The MS-OFFLINE situation will trigger this event and your defined "Agent Offline Process" takes place. You may create a "Warning" ITM situation to be notified in such a case and eventually perform some analysis.
+
+**Conclusion:**
+
+You may consider agents as not-responsive only when **StatusA**= "Y" and **ResponseStatus**= "NO response". Eventually further selective analysis can be performed in case of StatusA="N".
+
+SAMPLE Situations:
+
+
 
 ### 3.2 Workspaces
 
