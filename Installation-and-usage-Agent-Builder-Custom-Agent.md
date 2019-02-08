@@ -23,7 +23,7 @@
 
 ## 1. INSTALLATION
 
-1. If you did not done it already [download](http://adsf) the latest release of this tool on the host where you want to install the Agent Builder Customer agent
+1. If you did not done it already [download](http://adsf) the latest release of this tool on the host where you want to install the Agent Builder Custom agent
 1. The zip downloaded contains the following files:
     * Readme
     * Agentbuilder Custom Agent install packages smai-agent_responsiveness-[version][zip,tgz]
@@ -45,12 +45,16 @@
 Agent can be configured either using cmd line (itmcmd config) or the GUI based configuration (itmcmd manage)
 
 COMMAND LINE:
+
 To configure the agent, run:
-    /opt/IBM/ITM/bin/itmcmd config -A 55
+
+    >/opt/IBM/ITM/bin/itmcmd config -A 55
 To start the agent, run:
-    /opt/IBM/ITM/bin/itmcmd agent start 55
+
+    >/opt/IBM/ITM/bin/itmcmd agent start 55
 To stop the agent, run:
-    /opt/IBM/ITM/bin/itmcmd agent stop 55
+
+    >/opt/IBM/ITM/bin/itmcmd agent stop 55
 
 GUI:
 1. Run ITMHOME/bin/itmcmd manage &
