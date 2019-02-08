@@ -67,7 +67,7 @@ GUI:
 
 1. Configure TEMS connection and click **OK**. Note: Best practice is to use "ResponisvenessNode" equal to "TEMS Node ID"
 
-    ![guiconfig4](https://user-images.githubusercontent.com/22491423/52478340-607e5100-2ba5-11e9-92e6-473c6340cc53.png)
+    ![guiconfig4](https://user-images.githubusercontent.com/22491423/52478531-ee5a3c00-2ba5-11e9-9f6a-c8273e502d19.png)
 
 ### 2.2 Advanced configuration]
 
