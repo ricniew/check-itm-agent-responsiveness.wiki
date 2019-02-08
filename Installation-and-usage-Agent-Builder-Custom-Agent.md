@@ -158,17 +158,13 @@ This "Agent Responsiveness" AB Agent is using Script Provider as main data colle
 You may change it if your require a different interval, for example change from 5min (300) to 15min (900) if you want  to run the script every 15min.
 
 
-
-
-
-
 ## 3 CUSTOMIZATION
 
 ### 3.1 Situations
 
-**Considerations**
+<u> **Considerations**<u> 
 
-The Tivoli Enterprise Portal view for the not-responsive agents is the following.
+The Tivoli Enterprise Portal view for the not-responsive agents (Navigator item "Responsiveness") is the following.
 
     ManagedSystemName       ProductCode StatusB ResponseStatus     StatusA  ManagingSystem
     --------------          ----------- ------- ----------------   -------  --------------
@@ -200,7 +196,7 @@ When StatusA= "N" and ResponseStatus= "NO response" this could have the followin
 
 You may consider agents as not-responsive only when **StatusA**= "Y" and **ResponseStatus**= "NO response". Eventually further selective analysis can be performed in case of StatusA="N".
 
-SAMPLE Situations:
+<u> **SAMPLE Situations**<u> 
 
 
 
