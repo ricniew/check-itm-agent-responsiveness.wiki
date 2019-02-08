@@ -12,11 +12,7 @@
 
 [3.2 Workspaces](#32-workspaces)
 
-[4. CONSIDERATIONS](#4-considerations)
-
-[4.1 Interpreting results](#41-interpreting-results)
-
-[4.2 Run time](#42-run-time)
+[4. RUNTIME](#4-runtime)
 
 [5. TROUBLESHOOTING and files created](#5-troubleshooting-and-files-created)
 
