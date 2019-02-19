@@ -145,7 +145,7 @@ Depending on the parameters used and the amount of existing agents it can take u
 
 ## 4. TROUBLESHOOTING and files created
 
-The files created are:
+The files created are in case you do not use "-n" parameter (check is done for the all agents configured in "-t" parameter for all TEMS):
 
 | File        | Description |
 | ----------- | ----------- |
@@ -154,5 +154,15 @@ The files created are:
 | LOGDIR/checkresp.summary.log | Summary results |
 | LOGDIR/logs/checkresp.responsive.log | List of responsive agents| 
 | LOGDIR/logs/checkresp.notresponsive.log | List of not-responsive agents|  
+
+The files created are in case you check is done for the all agents configured for a specific TEMS (TEMS Node Id) set in "-t" parameter:
+
+| File        | Description |
+| ----------- | ----------- |
+| LOGDIR/checkresp.[TEMS Node Id].messages-0.log | Procedure message flow |
+| LOGDIR/checkresp.[TEMS Node Id].messages-1.log | Procedure message flow previous run|
+| LOGDIR/checkresp.[TEMS Node Id].summary.log | Summary results |
+| LOGDIR/logs/checkresp.[TEMS Node Id].responsive.log | List of responsive agents| 
+| LOGDIR/logs/checkresp.[TEMS Node Id].notresponsive.log | List of not-responsive agents|  
 
 Check logs or run the procedure with "-pr" argument (messages are written to STDOUT) and check procedure flow and any PERL errors reported.
