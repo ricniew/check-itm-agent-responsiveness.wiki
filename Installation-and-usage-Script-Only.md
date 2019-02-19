@@ -34,7 +34,7 @@
 ## 2. CONSIDERATIONS
 
 ### 2.1 Interpreting output
-Please note that responsive agents are not reported to STDOUT (but you can modify the procedure to do so, however this would have an impact on the AgentBuilder agent and you must then also modify agent's project). The output of the procedure for the not-responsive agents is the following (output files are described here [files created](#4-troubleshooting-and-files-created) ):
+Please note that responsive agents are not reported to STDOUT. The output of the procedure for the not-responsive agents is the following (output files are described here [files created](#4-troubleshooting-and-files-created) ):
 
     ManagedSystemName       ProductCode StatusB ResponseStatus     StatusA  ManagingSystem
     --------------          ----------- ------- ----------------   -------  --------------
@@ -69,6 +69,8 @@ You may consider agents as not-responsive only when **StatusA**= "Y" and **Respo
 ### 2.2 Run time
 
 Depending on the parameters used and the amount of existing agents it can take up 20 minutes until procedure is finished. If you not set the "-n" parameter all agent's types ("-t" parameter) are checked for the entire environment. This will take time. 
+
+If you start the procedure for a specific TEMS ("-n" parameter) only, then it will finished in less then 2 minutes.
 
 
 ## 3. USAGE
