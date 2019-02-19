@@ -202,12 +202,10 @@ You may consider agents as not-responsive only when **StatusA**= "Y" and **Respo
 
 ### 3.2 Workspaces
 
-There are no workspaces defined by default. But you can easily created one using Tivoli Enterprise Portal.
-Here some examples:
+There are workspaces defined by default. But you can easily create your own by using Tivoli Enterprise Portal.
 
-![image](https://user-images.githubusercontent.com/22491423/52477633-ea78ea80-2ba2-11e9-9a8a-2d957d60d1e4.png)
-
-![imagealert](https://user-images.githubusercontent.com/22491423/52477347-d54f8c00-2ba1-11e9-95cb-a6afe1159269.png)
+Sample:
+![imageworks](https://user-images.githubusercontent.com/22491423/53029182-99051100-3468-11e9-80b6-41a13d5b6d14.png)
 
 ## 4 RUNTIME
 
