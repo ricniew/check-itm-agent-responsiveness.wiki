@@ -152,8 +152,8 @@ The files created are in case you do not use "-n" parameter (check is done for t
 | LOGDIR/checkresp.messages-0.log | Procedure message flow |
 | LOGDIR/checkresp.messages-1.log | Procedure message flow previous run|
 | LOGDIR/checkresp.summary.log | Summary results |
-| LOGDIR/logs/checkresp.responsive.log | List of responsive agents| 
-| LOGDIR/logs/checkresp.notresponsive.log | List of not-responsive agents|  
+| LOGDIR/checkresp.responsive.log | List of responsive agents| 
+| LOGDIR/checkresp.notresponsive.log | List of not-responsive agents|  
 
 Files created in case you check all agents configured for a specific TEMS (TEMS Node Id) set in "-t" parameter:
 
@@ -162,7 +162,7 @@ Files created in case you check all agents configured for a specific TEMS (TEMS 
 | LOGDIR/checkresp.[TEMS Node Id].messages-0.log | Procedure message flow |
 | LOGDIR/checkresp.[TEMS Node Id].messages-1.log | Procedure message flow previous run|
 | LOGDIR/checkresp.[TEMS Node Id].summary.log | Summary results |
-| LOGDIR/logs/checkresp.[TEMS Node Id].responsive.log | List of responsive agents| 
-| LOGDIR/logs/checkresp.[TEMS Node Id].notresponsive.log | List of not-responsive agents|  
+| LOGDIR/checkresp.[TEMS Node Id].responsive.log | List of responsive agents| 
+| LOGDIR/checkresp.[TEMS Node Id].notresponsive.log | List of not-responsive agents|  
 
 Check logs or run the procedure with "-pr" argument (messages are written to STDOUT) and check procedure flow and any PERL errors reported.
