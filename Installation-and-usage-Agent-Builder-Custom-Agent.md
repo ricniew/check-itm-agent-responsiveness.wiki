@@ -222,10 +222,10 @@ The files created are:
 
 | File        | Description |
 | ----------- | ----------- |
-| LOGDIR/checkresp.messages-0.log | Procedure message flow |
-| LOGDIR/checkresp.messages-1.log | Procedure message flow previous run|
-| LOGDIR/checkresp.summary.log | Summary results |
-| LOGDIR/logs/checkresp.responsive.log | List of responsive agents| 
-| LOGDIR/logs/checkresp.notresponsive.log | List of not-responsive agents|  
+| LOGDIR/checkresp.[TEMS Node Id].messages-0.log | Procedure message flow |
+| LOGDIR/checkresp.[TEMS Node Id].messages-1.log | Procedure message flow previous run|
+| LOGDIR/checkresp.[TEMS Node Id].summary.log | Summary results |
+| LOGDIR/logs/checkresp.[TEMS Node Id].responsive.log | List of responsive agents| 
+| LOGDIR/logs/checkresp.[TEMS Node Id].notresponsive.log | List of not-responsive agents|  
 
 Check logs or run the procedure with "-pr" argument (messages are written to STDOUT) and check procedure flow and any PERL errors reported.
