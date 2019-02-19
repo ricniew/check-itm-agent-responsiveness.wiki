@@ -155,7 +155,7 @@ The files created are in case you do not use "-n" parameter (check is done for t
 | LOGDIR/logs/checkresp.responsive.log | List of responsive agents| 
 | LOGDIR/logs/checkresp.notresponsive.log | List of not-responsive agents|  
 
-The files created are in case you check is done for the all agents configured for a specific TEMS (TEMS Node Id) set in "-t" parameter:
+Files created in case you check all agents configured for a specific TEMS (TEMS Node Id) set in "-t" parameter:
 
 | File        | Description |
 | ----------- | ----------- |
