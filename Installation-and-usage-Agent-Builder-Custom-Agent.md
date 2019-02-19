@@ -190,7 +190,7 @@ The Tivoli Enterprise Portal view for the not-responsive agents (Navigator item 
 
 **Conclusion:**
 
-You may consider agents as not-responsive only when **StatusA**= "Y" and **ResponseStatus**= "NO response". At the end of the end day further selective analysis could be performed for StatusA="N".
+You may consider agents as not-responsive only when **StatusA**= "Y" and **ResponseStatus**= "NO response". At the end of the day further selective analysis could be performed for StatusA="N".
 
 <u> **SAMPLE Situations**<u> 
 1. Situation to be alerted for not-responsive agents (critical)
