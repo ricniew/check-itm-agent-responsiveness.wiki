@@ -186,7 +186,9 @@ The Tivoli Enterprise Portal view for the not-responsive agents (Navigator item 
 
 1. In big environments with thousand of agents it is normal that agents are stopped (for example because of a maintenance window). In this specific case it could be that just after the real time data request the agent was stopped manually, hence no data was send back to the TEMS. The tool assumes that agent is not responsive and no further checks are performed (to reduce the run time). Therefore you need to use the "Consecutive True Intervals" setting in the situation definition. Then you will only get alerts when agent did not respond two times in a row. 
 
-1. Agent times out after data was requested. Here no further actions are required. The MS-OFFLINE situation will trigger this event and your defined "Agent Offline Process" takes place. You may create a "Warning" ITM situation to be notified in such a case and eventually perform some analysis.
+1. Also, it may happen that an agent does not answer's in time (default timeout is 60 seconds) but does answer quickly in next interval. This could be related to temporary higher load on a ITM Servers or due network issue. This is another reason why you should use at least two "Consecutive True Intervals" in your situation definitions.
+
+1. Agent times out and goes off line after data was requested. Here no further actions are required. The MS-OFFLINE situation will trigger this event and your defined "Agent Offline Process" takes place. You may create a "Warning" ITM situation to be notified in such a case and eventually perform some analysis.
 
 **Conclusion:**
 
