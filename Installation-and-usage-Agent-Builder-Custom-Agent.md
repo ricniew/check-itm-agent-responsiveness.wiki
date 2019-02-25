@@ -192,7 +192,7 @@ The Tivoli Enterprise Portal view for the not-responsive agents (Navigator item 
 
 **Conclusion:**
 
-You may consider agents as not-responsive only when **StatusA**= "Y" and **ResponseStatus**= "NO response". At the end of the day further selective analysis could be performed for StatusA="N".
+You may consider agents as not-responsive only when **StatusA**= "Y" and **ResponseStatus**= "NO response". In case of StatusA="N" agent was most likely restarted or stopped manually due maintenance actions. However, at the end of the day further selective analysis could be performed for both situations (to find any pattern/message which could point to a root cause why agents stops being responsive).
 
 <u> **SAMPLE Situations**<u> 
 1. Situation to be alerted for not-responsive agents (critical)
