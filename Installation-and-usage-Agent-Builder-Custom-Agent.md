@@ -224,4 +224,15 @@ The files created are:
 | LOGDIR/checkresp.[TEMS Node Id].responsive.log | List of responsive agents| 
 | LOGDIR/checkresp.[TEMS Node Id].notresponsive.log | List of not-responsive agents|  
 
-Check logs or run the procedure with "-pr" argument (messages are written to STDOUT) and check procedure flow and any PERL errors reported.
+Check logs or run the procedure with "-pr" argument (messages are written to STDOUT) and check procedure flow and any PERL errors reported:
+
+<u>Linux/Unix:<u>
+
+`/opt/IBM/ITM/lx8266/55/bin/check_resp.pl -s itm63s113 -p 1920 -u sysadmin -w mypass -n REMOTE1_LAB -t nt lz ux -pr -l /tmp`
+
+<u>Windows:<u>
+
+`C:\IBM\ITM\TMAITM6\check_resp.pl -s itm63s113 -p 1920 -u sysadmin -w mypass -n REMOTE1_LAB -t nt lz ux -pr -l C:\TEMP`
+
+
+
