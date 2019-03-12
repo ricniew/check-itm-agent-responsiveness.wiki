@@ -167,4 +167,4 @@ Files created in case you check all agents configured for a specific TEMS (TEMS 
 | LOGDIR/checkresp.[TEMS Node Id].responsive.log | List of responsive agents| 
 | LOGDIR/checkresp.[TEMS Node Id].notresponsive.log | List of not-responsive agents|  
 
-Check logs or run the procedure with "-pr" argument (messages are written to STDOUT) and check procedure flow and any PERL errors reported.
+Check logs or run the procedure with "-pr" argument again (messages are written to STDOUT) and check message flow for any PERL or other errors reported.
