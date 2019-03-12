@@ -251,7 +251,7 @@ The files created are:
 | LOGDIR/checkresp.[TEMS Node Id].responsive.log | List of responsive agents| 
 | LOGDIR/checkresp.[TEMS Node Id].notresponsive.log | List of not-responsive agents|  
 
-Check logs or run the procedure with "-pr" argument (messages are written to STDOUT) and check procedure flow and any PERL errors reported:
+Check logs or run the procedure with "-pr" argument (messages are written to STDOUT) and check message flow for any PERL or other errors reported.
 
 <u>Linux/Unix:<u>
 
