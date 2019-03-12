@@ -213,7 +213,7 @@ Sample:
 
 ## 4 RUNTIME
 
-Depending on the parameters used and the amount of existing agents it can take time until procedure is finished. The agent passes the "TEMS Node ID" configuration parameter to the script ("-n" argument ). Thus it runs the procedure for each TEMS separately and in parallel. It should not impact ITM HUB TEMS server performance, at least it was not seen during the test with around 8 RTEMS and approximately 1200 agents per TEMS. You may see an increase of the CPU utilization for about 30 seconds.
+Depending on the parameters used and the amount of existing agents it can take time until procedure is finished. The  "TEMS Node ID" configuration parameter is passed to the script ("-n" argument ). Thus it runs the procedure for each TEMS separately and in parallel. It should not impact ITM HUB TEMS server performance, at least it was not seen during the test with 8 RTEMS and approximately 1200 agents connected per TEMS. You may see a slightly higher CPU utilization for about 30 seconds on the HUB and for some seconds on the RTEMSs.
 
 
 
