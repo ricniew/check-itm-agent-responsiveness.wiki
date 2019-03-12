@@ -40,6 +40,8 @@
 
 ### 2.1 Initial Configuration
 
+It is recommended to create a Subnode configuration for **each existing TEMS** (RTEMS1, RTEMS2,...). Subnodes are handled in parallel (script started per Subnode) in different threads. That way you can reduce the time it takes to check your entire environment. 
+
 Agent can be configured either using cmd line (itmcmd config) or the GUI based configuration (itmcmd manage)
 
 **Configure using CMD line:**
@@ -235,7 +237,7 @@ Sample:
 
 ## 4 RUNTIME
 
-Depending on the parameters used and the amount of existing agents it can take time until procedure is finished. The  "TEMS Node ID" configuration parameter is passed to the script ("-n" argument ). Thus it runs the procedure for each TEMS separately and in parallel. It should not impact ITM HUB TEMS server performance, at least it was not seen during the test with 8 RTEMS and approximately 1200 agents connected per TEMS. You may see a slightly higher CPU utilization for about 30 seconds on the HUB and for some seconds on the RTEMSs.
+Depending on the parameters used and the amount of existing agents it can take time until procedure is finished. The  "TEMS Node ID" configuration parameter is passed to the script ("-n" argument ). Thus it runs the procedure for each TEMS separately and in parallel. It should not impact ITM HUB TEMS server performance, at least it was not seen during the test with 8 RTEMS and approximately 1200 agents connected per TEMS. You may see a slightly higher CPU utilization for about 30 seconds on the HUB and for some seconds on the RTEMSs. The runtime depends on the amount of agents connected to a TEMS, bandwidth and amount of not responsive agents (because TEMS is waiting one minute for the agents to respond, see parameter _-o : SQL Timeout value, default is 60 = 1min_). 
 
 
 
