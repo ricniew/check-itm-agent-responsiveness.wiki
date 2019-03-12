@@ -52,72 +52,68 @@ To stop the agent, run:
 
     >/opt/IBM/ITM/bin/itmcmd agent stop 55
 
-Sample configuration run:
 
-    /opt/IBM/ITM/bin/itmcmd config -A 55
-    Agent configuration started...
-    Edit "Monitoring Agent for Agent Responsiveness" settings? [ 1=Yes, 2=No ] (default is: 1): 
-    
-    MyGlobalConfig : 
-    Generell settings
-    
-    HUB TEMS hostname or IP address
-    hubhost (default is: itm63s113): itm63s113
-    HUB TEMS SOAP port (defaults are HTTP:1920 HTTPS:3661)
-    soapport (default is: 1920): 
-    Log directory where outputs should be saved (usually ITM logs folder)
-    logdir (default is: /opt/IBM/ITM/logs): /opt/IBM/ITM/logs
-    ITM user allowed to run SOAP queries
-    user (default is: sysadmin): sysadmin
-    ITM user password
-    Enter password (default is: ***):  
-    Re-type : password (default is: ***):  
-    
-    
-    ResponsivenessNode : 
-    A unique name, for example the TEMS ID set in the "TEMS Node ID" parameter
-
-    'ResponsivenessNode' settings:  ResponsivenessNode=null 
-    Edit 'ResponsivenessNode' settings, [1=Add, 2=Edit, 3=Del, 4=Next, 5=Exit] (default is: 5): 1
-    ResponsivenessNode (default is: ): HUB_TEMSLAB
-    Tivoli Managing Server node id (CMS_NODEID variable)
-    TEMS Node ID (default is: ): HUB_TEMSLAB
-    Agent type a responsive check should be performed for (e.g. lz nt ux)
-    Agent Type (default is: ): lz nt
-    
-    'ResponsivenessNode' settings:  ResponsivenessNode=null 
-    Edit 'ResponsivenessNode' settings, [1=Add, 2=Edit, 3=Del, 4=Next, 5=Exit] (default is: 5): 1
-    ResponsivenessNode (default is: ): REMOTE1_LAB
-    Tivoli Managing Server node id (CMS_NODEID variable)
-    TEMS Node ID (default is: ): REMOTE1_LAB
-    Agent type a responsive check should be performed for (e.g. lz nt ux)
-    Agent Type (default is: ): lz nt
-    
-    'ResponsivenessNode' settings:  ResponsivenessNode=null 
-    Edit 'ResponsivenessNode' settings, [1=Add, 2=Edit, 3=Del, 4=Next, 5=Exit] (default is: 5): 
-    
-    
-    Will this agent connect to a TEMS? [1=YES, 2=NO] (Default is: 1): 
-    
-    Network Protocol [ip, sna, ip.pipe, ip.spipe, ip6, ip6.pipe or ip6.spipe] (Default is: ip.pipe): 
-    
-         Now choose the next protocol from one of these:                            
-         - ip
-         - sna
-         - ip.spipe
-         - ip6
-         - ip6.pipe
-         - ip6.spipe
-         - 0 for none                                                               
-    Network Protocol 2 (Default is: 0): 
-    TEMS Host Name for IPv4 (Default is: sles1164): 
-    IP.PIPE Port Number (Default is: 1918): 
-    Enter name of KDC_PARTITION (Default is: null): 
-    
-    Configure connection for a secondary TEMS? [1=YES, 2=NO] (Default is: 2): 
-    Enter Optional Primary Network Name or 0 for "none" (Default is: 0): 
-    Disable HTTP? [1=YES, 2=NO] (Default is: 2): 
-    Agent configuration completed...
+**Sample configuration run:**
+<br> `/opt/IBM/ITM/bin/`**itmcmd config -A 55**
+<br> `Agent configuration started...`
+<br> `Edit "Monitoring Agent for Agent Responsiveness" settings?** [ 1=Yes, 2=No ] (default is: 1): `**1**
+<br> ``
+<br> `MyGlobalConfig :`
+<br> `Generell settings`
+<br> ``
+<br> `HUB TEMS hostname or IP address`
+<br> `hubhost (default is: itm63s113): `**itm63s113**
+<br> `HUB TEMS SOAP port (defaults are HTTP:1920 HTTPS:3661)`
+<br> `soapport (default is: 1920):`**1920**
+<br> `Agent's Log Directory where files should be saved (for example /opt/IBM/ITM/logs)`
+<br> `logdir (default is: /opt/IBM/ITM/logs): `**/opt/IBM/ITM/logs**
+<br> `ITM user allowed to run SOAP queries`
+<br> `user (default is: sysadmin): `**sysadmin**
+<br> `ITM user's password`
+<br> `Enter password (default is: ***): `**mypass** 
+<br> `Re-type : password (default is: ***): `**mypass** 
+<br> ` ` 
+<br> `ResponsivenessNode : `
+<br> `A unique name of the Sub Node. Should be equal to the TEMS Node id (TEMS Name). Alternatively TEMS hostname could be used.`
+<br> ` ` 
+<br> `'ResponsivenessNode' settings:  ResponsivenessNode=null `
+<br> `Edit 'ResponsivenessNode' settings, [1=Add, 2=Edit, 3=Del, 4=Next, 5=Exit] (default is: 5): `**1**
+<br> `ResponsivenessNode (default is: ): `**HUB_TEMSLAB**
+<br> `TEMS Name must be equal to the Tivoli Managing Server Node Id (CMS_NODEID variable)`
+<br> `TEMS Node ID (default is: ): `**HUB_TEMSLAB**
+<br> `Agent type a responsive check should be performed for (for example: lz nt ux)`
+<br> `Agent Type (default is: ): `**lz nt**
+<br> ` `
+<br> `'ResponsivenessNode' settings:  ResponsivenessNode=null `
+<br> `Edit 'ResponsivenessNode' settings, [1=Add, 2=Edit, 3=Del, 4=Next, 5=Exit] (default is: 5): `**1**
+<br> `ResponsivenessNode (default is: ): `**REMOTE1_LAB**
+<br> `TEMS Name must be equal to the Tivoli Managing Server Node Id (CMS_NODEID variable)`
+<br> `TEMS Node ID (default is: ): `**REMOTE1_LAB**
+<br> `Agent type a responsive check should be performed for (for example: lz nt ux)`
+<br> `Agent Type (default is: ): `**lz nt**
+<br> ` `
+<br> `'ResponsivenessNode' settings:  ResponsivenessNode=null `
+<br> `Edit 'ResponsivenessNode' settings, [1=Add, 2=Edit, 3=Del, 4=Next, 5=Exit] (default is: 5): `**enter**
+<br> ` `
+<br> `Will this agent connect to a TEMS? [1=YES, 2=NO] (Default is: 1): `**enter**
+<br> `Network Protocol [ip, sna, ip.pipe, ip.spipe, ip6, ip6.pipe or ip6.spipe] (Default is: ip.pipe): `**ip.spipe**
+<br> `  Now choose the next protocol from one of these: `
+<br> `     - ip`
+<br> `     - sna`
+<br> `     - ip.spipe`
+<br> `     - ip6`
+<br> `     - ip6.pipe`
+<br> `     - ip6.spipe`
+<br> `     - 0 for none`                                                               
+<br> `Network Protocol 2 (Default is: 0): `**enter**
+<br> `TEMS Host Name for IPv4 (Default is: localhost): `**sles1164**
+<br> `IP.PIPE Port Number (Default is: 1918): `**3661**
+<br> `Enter name of KDC_PARTITION (Default is: null): `**enter**
+<br> ` `
+<br> `Configure connection for a secondary TEMS? [1=YES, 2=NO] (Default is: 2): `**enter**
+<br> `Enter Optional Primary Network Name or 0 for "none" (Default is: 0): `**enter**
+<br> `Disable HTTP? [1=YES, 2=NO] (Default is: 2): `**enter**
+<br> `Agent configuration completed...`
     
 **Configure using GUI:**
 
@@ -143,7 +139,7 @@ Sample configuration run:
 
 There is a list of environment variables for the Agent Builder. Those variables control the behavior of the agent at run time. Please see Knowledge Center for Details: [List of environment variables](https://www.ibm.com/support/knowledgecenter/en/SSMKFH/com.ibm.apmaas.doc/builder/ab_ts_env_variables.htm)
 
-This "Agent Responsiveness" AB Agent is using Script Provider as main data collection source. And it is configured to run the Script every 5min. Therefore following is set by default for **this** Agent (time values "300" in seconds):
+This Custom AB Agent is using the Script Provider as main data collection source. And it is configured to run the script every 5min. Therefore following is set by default for **this** Agent (time values e.g. "300" in seconds):
 
     CDP_DP_CACHE_TTL=300
     CDP_DP_SCRIPT_TIMEOUT=300
@@ -162,11 +158,8 @@ You may change it if your require a different interval, for example change from 
 
 The Tivoli Enterprise Portal view for the not-responsive agents (Navigator item "Responsiveness") is the following.
 
-    ManagedSystemName       ProductCode StatusB ResponseStatus     StatusA  ManagingSystem
-    --------------          ----------- ------- ----------------   -------  --------------
-    itaipu000:LZ            ;LZ         ;Y      ;NO Response       ;Y       ;HUB_TEMSLAB
-    krakow111:LZ            ;LZ         ;Y      ;NO Response       ;N       ;HUB_TEMSLAB
-
+![sampleRpt](https://user-images.githubusercontent.com/22491423/54207156-f88b9500-44d9-11e9-800f-fb00d2a815d4.png)
+ 
 **Where:**
 
 &nbsp;&nbsp;&nbsp;&nbsp;ManagedSystemName  = _Managed System Name_
