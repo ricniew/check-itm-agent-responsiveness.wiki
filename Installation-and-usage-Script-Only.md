@@ -68,9 +68,7 @@ You may consider agents as not-responsive only when **StatusA**= "Y" and **Respo
 
 ### 2.2 Run time
 
-Depending on the parameters used and the amount of existing agents it can take up 20 minutes until procedure is finished. If you not set the "-n" parameter all agent's types ("-t" parameter) are checked for the entire environment. This will take time. 
-
-If you start the procedure for a specific TEMS ("-n" parameter) only, then it will finished in less then 2 minutes.
+Depending on the parameters used and the amount of existing agents it can take up to some minutes until procedure is finished. **If you not set the "-n" parameter (specific TEMS Node ID) all agent types set ("-t" parameter) are checked for the entire environment (!connected to all TEMS)**. It is recommended to start the script first for a particular TEMS. In this case it will finished within 1-2 minutes (it could be seconds it depends on the network bandwidth and especially on the amount of agents connected to this TEMS). During my test it took about 60 seconds for a TEMS with 1000 agents (nt,lz) connected. Please also note that if all agents are responsive the script finishes much quicker. This because TEMS is waiting one minute for the agents to respond (see
 
 
 ## 3. USAGE
