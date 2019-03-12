@@ -10,7 +10,9 @@
 
 [3.1 Situations](#31-situations)
 
-[3.2 Workspaces](#32-workspaces)
+[3.2 Attributes](#33-attributes)
+
+[3.3 Workspaces](#33-workspaces)
 
 [4. RUNTIME](#4-runtime)
 
@@ -199,7 +201,32 @@ You may consider agents as not-responsive only when **StatusA**= "Y" and **Respo
 
     ![sitwarn](https://user-images.githubusercontent.com/22491423/52493366-90404f80-2bcb-11e9-8618-c4dbf73e89e2.png)
 
-### 3.2 Workspaces
+### 3.2 Attributes
+
+Two groups exists:
+
+1. Responsiveness attributes: Data gathered using script **check_resp.pl**. This attribute group is displayed as K55 RESPONSIVENESS in the situation editor.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**Node** : The managed system name of the agent. The type is string (32 bytes long).
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**Timestamp** : The value is the time collected from the agent system when the data row was built and sent from the agent to the Tivoli Enterprise Monitoring Server (or stored for historical purposes). It represents the local time zone of the agent system. The type is timestamp.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**ManagedSystemName** : Agent Manged System Name. The type is string (64 bytes long).
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**ProductCode** : ITM product code ( e.g. UX; NT,...). The type is string (2 bytes long).
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**StatusB** : Agent status before script execution ( "Y" ON-LINE, "N" OFF-LINE). The type is string (1 bytes long).
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**ResponseStatus**: Status if agent is responsive or not (provides data). The type is string (16 bytes long).
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**StatusA**: Agent status after script execution ( "Y" ON-LINE, "N" OFF-LINE). The type is string (1 bytes long).
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**ManagingSystem** : TEMS Agent is connected to. The type is string (64 bytes long).
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**Hostname** : Host the non-responsive agent is running on. The type is string (34 bytes long).
+
+
+2. Summary attributes: Data gathered from log files **${K55_LOGDIR}/checkresp_${K55_TEMS_NAME}_summary.log** (created by script check_resp.pl during runtime). This attribute group is displayed as K55 SUMMARY in the situation editor.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**Node** : The managed system name of the agent. The type is string (32 bytes long).
+Timestamp
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**Timestamp** : The value is the time collected from the agent system when the data row was built and sent from the agent to the Tivoli Enterprise Monitoring Server (or stored for historical purposes). It represents the local time zone of the agent system. The type is timestamp.
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**TemsNode** : TEMS Name the not-responsive agent is connected with. The type is string (32 bytes long).
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**NotResponsive** : Amount of not responsive agents (for the configured agent type). The type is integer (32-bit counter).
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**Offline** : Amount of offline agents (for the configured agent type). The type is integer (32-bit counter).
+<br>&nbsp;&nbsp;&nbsp;&nbsp;**Responsive** : Amount of agents responded in time (for the configured agent type). The type is integer (32-bit counter).
+
+### 3.3 Workspaces
 
 There are workspaces defined by default. But you can easily create your own by using Tivoli Enterprise Portal.
 
