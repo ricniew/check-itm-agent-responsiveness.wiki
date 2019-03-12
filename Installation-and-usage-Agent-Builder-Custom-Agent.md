@@ -53,7 +53,7 @@ To stop the agent, run:
     >/opt/IBM/ITM/bin/itmcmd agent stop 55
 
 
-**Sample configuration run:**
+<u>Sample configuration run:</u>
 <br> `/opt/IBM/ITM/bin/`**itmcmd config -A 55**
 <br> `Agent configuration started...`
 <br> `Edit "Monitoring Agent for Agent Responsiveness" settings?** [ 1=Yes, 2=No ] (default is: 1): `**1**
@@ -115,6 +115,8 @@ To stop the agent, run:
 <br> `Disable HTTP? [1=YES, 2=NO] (Default is: 2): `**enter**
 <br> `Agent configuration completed...`
     
+<br> 
+
 **Configure using GUI:**
 
 1. Run ITMHOME/bin/itmcmd manage &
