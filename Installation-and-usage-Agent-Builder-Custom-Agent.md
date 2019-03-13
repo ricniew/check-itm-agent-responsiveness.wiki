@@ -60,11 +60,11 @@ To stop the agent, run:
 <u>Sample configuration run:</u>
 <br> `/opt/IBM/ITM/bin/`**itmcmd config -A 55**
 <br> `Agent configuration started...`
-<br> `Edit "Monitoring Agent for Agent Responsiveness" settings?** [ 1=Yes, 2=No ] (default is: 1): `**1**
-<br> ``
+<br> `Edit "Monitoring Agent for Agent Responsiveness" settings? [ 1=Yes, 2=No ] (default is: 1): `**1**
+<br> ` `
 <br> `MyGlobalConfig :`
 <br> `Generell settings`
-<br> ``
+<br> ` `
 <br> `HUB TEMS hostname or IP address`
 <br> `hubhost (default is: itm63s113): `**itm63s113**
 <br> `HUB TEMS SOAP port (defaults are HTTP:1920 HTTPS:3661)`
