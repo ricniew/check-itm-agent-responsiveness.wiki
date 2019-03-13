@@ -160,6 +160,9 @@ Or open script with _vi_ and do the following:
 <br>`:%s/^M//g`
 <br>`# To enter ^M, type CTRL-V, then CTRL-M. That is, hold down the CTRL key then press V and M in succession.`
 
+Alternatively you can execute the script in the following way, that way you will not get the shell related error:
+<br>`/usr/bin/perl /opt/IBM/ITM/lx8266/55/bin/check_resp.pl ...`
+
 **Files created:**
 In case you do not use "-n" parameter (check is done for the all agents configured in "-t" parameter for all TEMS), the files created are :
 
