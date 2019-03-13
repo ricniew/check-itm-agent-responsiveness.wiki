@@ -145,7 +145,23 @@ Depending on the parameters used and the amount of existing agents it can take u
 
 ## 4. TROUBLESHOOTING and files created
 
-The files created are in case you do not use "-n" parameter (check is done for the all agents configured in "-t" parameter for all TEMS):
+Check logs or run the procedure with "-pr" argument again (messages are written to STDOUT) and check message flow for any PERL or other errors reported.
+
+If you get the following error while executing the script on Linux/Unix:
+
+`bash: /opt/IBM/ITM/lx8266/55/bin/check_resp.pl: /usr/bin/perl^M: bad interpreter: No such file or directory`
+
+Please do the following:
+<br>` sed -e "s/^M//" scriptname > newscriptname `
+
+Or open script with _vi_ and do the following:
+<br>`:e ++ff=unix` 
+<br>`:set list `
+<br>`:%s/^M//g`
+<br>`# To enter ^M, type CTRL-V, then CTRL-M. That is, hold down the CTRL key then press V and M in succession.`
+
+**Files created:**
+In case you do not use "-n" parameter (check is done for the all agents configured in "-t" parameter for all TEMS), the files created are :
 
 | File        | Description |
 | ----------- | ----------- |
@@ -155,7 +171,7 @@ The files created are in case you do not use "-n" parameter (check is done for t
 | LOGDIR/checkresp.responsive.log | List of responsive agents| 
 | LOGDIR/checkresp.notresponsive.log | List of not-responsive agents|  
 
-Files created in case you check all agents configured for a specific TEMS (TEMS Node Id) set in "-t" parameter:
+In case you check all agents configured for a specific TEMS (TEMS Node Id) set in "-t" parameter, files created are:
 
 | File        | Description |
 | ----------- | ----------- |
@@ -165,4 +181,3 @@ Files created in case you check all agents configured for a specific TEMS (TEMS 
 | LOGDIR/checkresp.[TEMS Node Id].responsive.log | List of responsive agents| 
 | LOGDIR/checkresp.[TEMS Node Id].notresponsive.log | List of not-responsive agents|  
 
-Check logs or run the procedure with "-pr" argument again (messages are written to STDOUT) and check message flow for any PERL or other errors reported.
