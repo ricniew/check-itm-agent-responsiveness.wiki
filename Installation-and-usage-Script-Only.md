@@ -60,7 +60,7 @@ When StatusA= "N" and ResponseStatus= "NO response" this could have the followin
 
 1. In big environments with thousand of agents it is normal that agents are stopped (for example because of a maintenance window). In this specific case it could be that just after the real time data request the agent was stopped manually, hence no data was send back to the TEMS. The tool assumes that agent is not responsive and no further checks are performed (to reduce the run time). Therefore you need to execute this script twice: _start, wait 15 min and execute it again_. Then compare both outputs and mark only those agent as not-responsive which are reported in both runs. 
 
-1. Similar results could be seen during TEMS restart and/or failback of agents from the failover to primary RTEMS. Therefore you need to know if there are an running housekeeping action on your ITM Server before running this script.
+1. Similar results could be seen during TEMS restart and/or failback of agents from the failover to primary RTEMS. Therefore you need to know if there are any running housekeeping activities on your ITM Server before running this script.
 
 1. Agent timed out after data was requested. Here no further actions are required. The MS-OFFLINE situation will trigger this event and your defined "Agent Offline Process" takes place.
 
