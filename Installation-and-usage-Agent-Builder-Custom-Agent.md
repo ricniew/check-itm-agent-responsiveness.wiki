@@ -171,7 +171,11 @@ This Custom AB Agent is using the Script Provider as main data collection source
     CDP_DP_IMPATIENT_COLLECTOR_TIMEOUT=10
     CDP_DP_INITIAL_COLLECTION_DELAY=5
 
-You may change it if your require a different interval, for example change from 5min (300) to 15min (900) if you want  to run the script every 15min.
+You may change it if your require a different interval, for example change from 5min (300) to 15min (900) if you want  to run the script every 15min. To do so, files below needs to be modified and agent needs to be restarted:
+
+<u>Linux/Unix</u>: ITMHOME/config/55.ini, for example `/opt/IBM/ITM/config/55.ini`
+<u>Windows</u>: ITMHOME/config/55.ini, for example `/opt/IBM/ITM/config/55.ini`
+
 
 
 ## 3 CUSTOMIZATION
