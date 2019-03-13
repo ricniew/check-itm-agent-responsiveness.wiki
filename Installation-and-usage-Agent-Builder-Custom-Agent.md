@@ -120,14 +120,20 @@ To stop the agent, run:
 **Configure using GUI:**
 
 <u>WINDOWS:</u>
+1. Run MTEMS tool and select K55 agent to configure
 
-![image1MTEMS](https://user-images.githubusercontent.com/22491423/54265363-5b7e3a00-4575-11e9-8548-1605a7201d0b.png)
+    ![image1MTEMS](https://user-images.githubusercontent.com/22491423/54271138-3d1e3b80-4581-11e9-92df-0f8a33add8f2.png)
 
-![image2MTEMS](https://user-images.githubusercontent.com/22491423/54271024-f9c3cd00-4580-11e9-8e62-5fd28e4b8a20.png)
+1. Set TEMS connection
 
-![image3MTEMS](https://user-images.githubusercontent.com/22491423/54267127-fc222900-4578-11e9-9949-0840b9ad0d0d.png)
+    ![image2MTEMS](https://user-images.githubusercontent.com/22491423/54271024-f9c3cd00-4580-11e9-8e62-5fd28e4b8a20.png)
 
-![image4MTEMS](https://user-images.githubusercontent.com/22491423/54266769-55d62380-4578-11e9-880b-ed1e92ce2466.png)
+1. Insert values required and click **next**
+
+    ![image3MTEMS](https://user-images.githubusercontent.com/22491423/54267127-fc222900-4578-11e9-9949-0840b9ad0d0d.png)
+
+1. Configure your sub node settings click **OK**. Note: Best practice is to use "ResponisvenessNode" equal to "TEMS Node ID"
+    ![image4MTEMS](https://user-images.githubusercontent.com/22491423/54266769-55d62380-4578-11e9-880b-ed1e92ce2466.png)
 
 
 <u>UNIX/LINUX:</u>
