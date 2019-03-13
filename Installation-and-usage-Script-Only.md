@@ -160,7 +160,7 @@ Or open script with _vi_ and do the following:
 <br>`:%s/^M//g`
 <br>`# To enter ^M, type CTRL-V, then CTRL-M. That is, hold down the CTRL key then press V and M in succession.`
 
-Alternatively you can execute the script in the following way, that way you will not get the shell related error:
+Alternatively you can execute the script as shown below, that way you will not get the shell related error:
 <br>`/usr/bin/perl /opt/IBM/ITM/lx8266/55/bin/check_resp.pl ...`
 
 **Files created:**
