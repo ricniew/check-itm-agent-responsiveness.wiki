@@ -24,16 +24,12 @@
 1. If you did not done it already [download](http://adsf) the latest release of this tool on the host where you want to install the Agent Builder Custom agent
 1. The zip downloaded contains the following files:
     * Readme
-    * Agentbuilder Custom Agent install packages smai-agent_responsiveness-[version][zip,tgz]
-    * Agentbuilder project AgentResponsiveness.zip
-
+    * Agentbuilder Custom Agent install packages **smai-agent_responsiveness-[version].[zip,tgz]**
+    * Agentbuilder project **AgentResponsiveness.zip**
 1. Unpack archive
-
-* Windows: Use your favorite file archiver (for example 7zip) to unpack file smai-agent_responsiveness-[version].zip
-
-* Unix/Linux: Use 'tar -xvf smai-agent_responsiveness-[version]tgz' (depending of your tar command version you uncompress it before using gunzip)
-
-1. Navigate into the "K55 Agent Responsiveness\scripts\common" directory
+    * Windows: Use your favorite file archiver (for example 7zip) to unpack file _smai-agent_responsiveness-[version].zip_, for example `"C:\Program Files\7-Zip\7z.exe" `**x**` C:\transfer\smai-agent_responsiveness-01.21.00.00.zip` or simply use the built in _Extract_ Windows utility in File Explorer
+    * Unix/Linux: Use `tar -xvf smai-agent_responsiveness-[version].tgz` (depending of your tar command version you may need to uncompress it using _gunzip_)
+1. Navigate into the "../K55 Agent Responsiveness/" and install the K55 custom agent using `InstallIraAgent.[bat,sh] itm_home_location`. Details can be found here https://www.ibm.com/support/knowledgecenter/en/SSTFXA_6.3.0.2/com.ibm.itm.doc_6.3/builder/ab_agent_install.htm
 
 
 ## 2. CONFIGURATION
