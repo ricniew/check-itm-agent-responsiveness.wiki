@@ -121,6 +121,8 @@ To stop the agent, run:
 
 <u>WINDOWS:</u>
 
+![image1MTEMS](https://user-images.githubusercontent.com/22491423/54265363-5b7e3a00-4575-11e9-8548-1605a7201d0b.png)
+
 
 <u>UNIX/LINUX:</u>
 1. Run ITMHOME/bin/itmcmd manage &
