@@ -123,7 +123,7 @@ To stop the agent, run:
 
 ![image1MTEMS](https://user-images.githubusercontent.com/22491423/54265363-5b7e3a00-4575-11e9-8548-1605a7201d0b.png)
 
-![image2MTEMS](https://user-images.githubusercontent.com/22491423/54265499-badc4a00-4575-11e9-8f6b-284dc2fd6bee.png)
+![image2MTEMS](https://user-images.githubusercontent.com/22491423/54271024-f9c3cd00-4580-11e9-8e62-5fd28e4b8a20.png)
 
 ![image3MTEMS](https://user-images.githubusercontent.com/22491423/54267127-fc222900-4578-11e9-9949-0840b9ad0d0d.png)
 
