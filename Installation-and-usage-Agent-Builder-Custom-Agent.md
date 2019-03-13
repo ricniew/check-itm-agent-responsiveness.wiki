@@ -40,7 +40,7 @@ It is recommended to create a Subnode configuration for **each existing TEMS** (
 
 Agent can be configured either using cmd line (itmcmd config) or the GUI based configuration (itmcmd manage)
 
-**Configure using CMD line:**
+**UNIX/Linux: Configure using CMD line:**
 
 To configure the agent, run:
 
@@ -119,6 +119,10 @@ To stop the agent, run:
 
 **Configure using GUI:**
 
+<u>WINDOWS:</u>
+
+
+<u>UNIX/LINUX:</u>
 1. Run ITMHOME/bin/itmcmd manage &
 
 1. Select configure
