@@ -175,7 +175,7 @@ You may change it if your require a different interval, for example change from 
 
 <u>Linux/Unix</u>: ITMHOME/config/55.ini, for example `/opt/IBM/ITM/config/55.ini`
 
-<u>Windows</u>: ITMHOME/tmaitm6/K55ENV, for example `c:\IBM\ITM\tmaitm6\K55ENV`
+<u>Windows</u>: ITMHOME\tmaitm6\K55ENV, for example `c:\IBM\ITM\tmaitm6\K55ENV`
 
 
 
