@@ -23,9 +23,9 @@
 
 1. If you did not done it already [download](http://adsf) the latest release of this tool.
 1. The zip downloaded contains the following files:
-    * Readme
-    * Agentbuilder archive
-    * xxxxxx
+    * Readme: Readme.MD
+    * Agentbuilder Custom Agent install packages **smai-agent_responsiveness-[version].[zip,tgz]**
+    * Agentbuilder project **K55.01.21.00.00.zip** 
 
 1. Extract **check_resp.pl** from the smai-agent_responsiveness-01.21.00.00.[zip,tgz] archive
     * Windows: open the zipped folder with File Explorer, navigate to "..\smai-agent_responsiveness-01.21.00.00.zip\ira\agent\common\scripts" directory, then drag the check_resp.pl file from the zipped folder to a new location.
