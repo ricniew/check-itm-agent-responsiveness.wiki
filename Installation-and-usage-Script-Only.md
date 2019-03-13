@@ -33,8 +33,6 @@
         1. If _tar version is >= tar-1.14.90_ use: `tar -xf smai-agent_responsiveness-01.21.00.00.tgz ira/agent/common/scripts/check_resp.pl --strip-components 4`
         1. Else use: `tar -xf smai-agent_responsiveness-01.21.00.00.tgz ira/agent/common/scripts/check_resp.pl --strip-path 4`
 
-1. Navigate into the "K55 Agent Responsiveness\scripts\common" directory
-
 
 ## 2. CONSIDERATIONS
 
