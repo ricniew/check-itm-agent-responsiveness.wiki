@@ -34,7 +34,7 @@
 ## 2. CONSIDERATIONS
 
 ### 2.1 Interpreting output
-Please note that responsive agents are not reported to STDOUT. The output of the procedure for the not-responsive agents is the following (output files are described here [files created](#4-troubleshooting-and-files-created) ):
+Please note that _responsive_ agents are not reported to STDOUT. The output of the procedure for the **not-responsive** agents is the following (output files are described here [files created](#4-troubleshooting-and-files-created) ):
 
     ManagedSystemName       ProductCode StatusB ResponseStatus     StatusA  ManagingSystem
     --------------          ----------- ------- ----------------   -------  --------------
