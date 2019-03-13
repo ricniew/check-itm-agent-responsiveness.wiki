@@ -127,8 +127,7 @@ To stop the agent, run:
 
 ![image3MTEMS](https://user-images.githubusercontent.com/22491423/54265571-ecedac00-4575-11e9-98ce-12be6cf5fe29.png)
 
-![image4MTEMS](https://user-images.githubusercontent.com/22491423/54265718-3d650980-4576-11e9-990e-33f63e8df54f.png)
-
+![image4MTEMS](https://user-images.githubusercontent.com/22491423/54266769-55d62380-4578-11e9-880b-ed1e92ce2466.png)
 
 
 <u>UNIX/LINUX:</u>
