@@ -20,7 +20,7 @@
 
 
 ## 1. INSTALLATION
-1. If you did not done it already [download](https://github.com/ricniew/check-itm-agent-responsiveness/releases) the latest zip release of this tool.
+1.If you did not done it already [download](https://github.com/ricniew/check-itm-agent-responsiveness/releases) the latest Source code zip/tar.gz (check-itm-agent-responsiveness-01.21.zip/tar.gz) release of this tool.
 1. The zip downloaded contains the following files:
     * Readme: **README.md**
     * Agentbuilder Custom Agent install packages **smai-agent_responsiveness-[version].[zip,tgz]**
