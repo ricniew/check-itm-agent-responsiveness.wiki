@@ -27,7 +27,12 @@
     * Agentbuilder archive
     * xxxxxx
 
-1. Unzip K55.zip
+1. Extract **check_resp.pl** from the smai-agent_responsiveness-01.21.00.00.[zip,tgz] archive
+    * Windows: open the zipped folder with File Explorer, navigate to "..\smai-agent_responsiveness-01.21.00.00.zip\ira\agent\common\scripts" directory, then drag the check_resp.pl file from the zipped folder to a new location.
+    * Linux/Unix: issue 
+        1. If _tar version is >= tar-1.14.90_ use: `tar -xf smai-agent_responsiveness-01.21.00.00.tgz ira/agent/common/scripts/check_resp.pl --strip-components 4`
+        1. Else use: `tar -xf smai-agent_responsiveness-01.21.00.00.tgz ira/agent/common/scripts/check_resp.pl --strip-path 4`
+
 1. Navigate into the "K55 Agent Responsiveness\scripts\common" directory
 
 
