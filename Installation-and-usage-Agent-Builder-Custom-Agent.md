@@ -263,5 +263,19 @@ Check logs or run the procedure with "-pr" argument (messages are written to STD
 
 `C:\IBM\ITM\TMAITM6\check_resp.pl -s itm63s113 -p 1920 -u sysadmin -w mypass -n REMOTE1_LAB -t nt lz ux -pr -l C:\TEMP`
 
+If you get the following error while executing the script on Linux/Unix:
 
+`bash: /opt/IBM/ITM/lx8266/55/bin/check_resp.pl: /usr/bin/perl^M: bad interpreter: No such file or directory`
+
+Please do the following:
+<br>` sed -e "s/^M//" scriptname > newscriptname `
+
+Or open script with _vi_ and do the following:
+<br>`:e ++ff=unix` 
+<br>`:set list `
+<br>`:%s/^M//g`
+<br>`# To enter ^M, type CTRL-V, then CTRL-M. That is, hold down the CTRL key then press V and M in succession.`
+
+Alternatively you can execute the script in the following way, that way you will not get the shell related error:
+<br>`/usr/bin/perl /opt/IBM/ITM/lx8266/55/bin/check_resp.pl ...`
 
